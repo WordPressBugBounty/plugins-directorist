@@ -20,9 +20,16 @@ if ( is_user_logged_in() ) :
     $show_menu       = ! empty( $attributes['showDashboardMenu'] );
     $avatar_size     = isset( $attributes['avatarSize'] ) ? min( 120, max( 20, absint( $attributes['avatarSize'] ) ) ) : 40;
     $avatar_radius   = isset( $attributes['avatarRadius'] ) ? min( 50, absint( $attributes['avatarRadius'] ) ) : 50;
+    $trigger_classes = 'directorist-account-block__trigger directorist-modal-trigger wp-block-button__link';
+    if ( ! $show_name ) {
+        $trigger_classes .= ' directorist-modal-trigger--icon-only';
+    }
+    if ( ! empty( $attributes['transparentLoggedInBackground'] ) ) {
+        $trigger_classes .= ' directorist-account-block__trigger--transparent';
+    }
     $trigger_attrs   = directorist_modal_block_wrapper_attributes(
         $attributes,
-        'directorist-account-block__trigger directorist-modal-trigger wp-block-button__link' . ( $show_name ? '' : ' directorist-modal-trigger--icon-only' ),
+        $trigger_classes,
         $show_icon ? 'author' : '',
         $content
     );
@@ -56,8 +63,18 @@ if ( is_user_logged_in() ) :
                 <?php directorist_account_block_avatar_image( $avatar_size, $avatar_radius ); ?>
             <?php endif; ?>
 
-            <?php if ( $show_name ) : ?>
-                <span class="directorist-account-block__display-name">
+            <?php if ( $show_name ) :
+                $name_color = $attributes['loggedInTextColor'] ?? '';
+                $name_style = '';
+                if ( is_string( $name_color ) && '' !== $name_color && false === strpos( $name_color, ';' ) ) {
+                    $name_style = 'color:' . $name_color;
+                    // WordPress's inline CSS filter rejects functional colors such as rgb().
+                    if ( ! preg_match( '/\A(?:rgba?|hsla?|hwb|lab|lch|oklab|oklch|color)\([a-z0-9.,%+\/\s-]+\)\z/i', $name_color ) ) {
+                        $name_style = safecss_filter_attr( $name_style );
+                    }
+                }
+                ?>
+                <span class="directorist-account-block__display-name"<?php if ( $name_style ) : ?> style="<?php echo esc_attr( $name_style ); ?>"<?php endif; ?>>
                     <?php echo esc_html( wp_get_current_user()->display_name ); ?>
                 </span>
             <?php endif; ?>

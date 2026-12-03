@@ -18,9 +18,11 @@ class ATBDP_Metabox {
      * and Save the meta data
      */
     public function __construct() {
+        // Payments can publish pending listings from frontend and gateway callbacks.
+        add_action( 'transition_post_status', [$this, 'publish_atbdp_listings'], 10, 3 );
+
         if ( is_admin() ) {
             add_action( 'add_meta_boxes_' . ATBDP_POST_TYPE, [$this, 'listing_metabox'] );
-            add_action( 'transition_post_status',    [$this, 'publish_atbdp_listings'], 10, 3 );
             add_action( 'transition_post_status',    [$this, 'clear_rejection_meta_on_resubmit'], 10, 3 );
             add_action( 'edit_post', [$this, 'save_post_meta'], 10, 2 );
             add_action( 'post_submitbox_misc_actions', [$this, 'post_submitbox_meta'] );
@@ -489,7 +491,8 @@ class ATBDP_Metabox {
             return;
         }
     
-        if ( $old_status !== 'pending' || $new_status !== 'publish' ) {
+        // Final preview submissions publish a private listing directly.
+        if ( ! in_array( $old_status, [ 'pending', 'private' ], true ) || $new_status !== 'publish' ) {
             return;
         }
     
@@ -498,7 +501,24 @@ class ATBDP_Metabox {
             return;
         }
     
-        do_action( 'atbdp_listing_published', $post->ID );
+        $listing_id = (int) $post->ID;
+        if ( \Directorist\Order\Mutation::in_transaction() ) {
+            \Directorist\Order\Mutation::defer_until_commit(
+                'listing_published:' . $listing_id,
+                static function () use ( $listing_id ) {
+                    global $wpdb;
+
+                    // Read committed status directly in case a savepoint rolled back the update.
+                    $status = $wpdb->get_var( $wpdb->prepare( "SELECT post_status FROM {$wpdb->posts} WHERE ID = %d", $listing_id ) );
+                    if ( 'publish' === $status ) {
+                        do_action( 'atbdp_listing_published', $listing_id );
+                    }
+                }
+            );
+            return;
+        }
+
+        do_action( 'atbdp_listing_published', $listing_id );
     }
 
     /**

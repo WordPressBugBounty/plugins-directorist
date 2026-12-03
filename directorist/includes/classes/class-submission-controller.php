@@ -821,7 +821,8 @@ class SubmissionController {
                 $listing_data['post_status'] = directorist_resolve_listing_status( (string) $listing_data['post_status'], $directory_id, $listing_id );
             }
 
-            $listing_id = wp_update_post( $listing_data );
+            $listing_data = apply_filters( 'directorist_update_listing_data', $listing_data, $posted_data, $form_fields );
+            $listing_id   = wp_update_post( $listing_data );
 
             if ( is_wp_error( $listing_id ) ) {
                 return $listing_id;
@@ -837,7 +838,8 @@ class SubmissionController {
         } else {
             $listing_data['post_status'] = $listing_create_status;
 
-            $listing_id = wp_insert_post( $listing_data );
+            $listing_data = apply_filters( 'directorist_insert_listing_data', $listing_data, $posted_data, $form_fields );
+            $listing_id   = wp_insert_post( $listing_data );
 
             if ( is_wp_error( $listing_id ) ) {
                 return $listing_id;
@@ -868,7 +870,7 @@ class SubmissionController {
                 do_action( 'atbdp_before_processing_listing_frontend', $listing_id );
             }
 
-            if ( 'publish' === $listing_create_status ) {
+            if ( 'publish' === get_post_status( $listing_id ) ) {
                 do_action( 'atbdp_listing_published', $listing_id );// for sending email notification
             }
         }

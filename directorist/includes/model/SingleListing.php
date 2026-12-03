@@ -1326,7 +1326,7 @@ class Directorist_Single_Listing {
         if ( ! Listing_Visibility::can_read_single( $this->id ) ) {
             return Listing_Visibility::denied_single_content( $this->id );
         }
-        $content = $this->post->post_content;
+        $content = \Directorist\Fields\Description_Field::sanitize_content( $this->post->post_content );
         $content = wpautop( $content );
         $content = $this->filter_single_listing_content( $content );
         $content = $this->fix_media_src_attributes( $content );
@@ -1593,6 +1593,7 @@ class Directorist_Single_Listing {
             'display_map_info'      => $display_map_info,
             'map_zoom_level'        => get_directorist_option( 'map_zoom_level', 16 ),
             'cat_icon'              => $cat_icon,
+            'cat_icon_url'          => \Directorist\Helper::get_icon_src( 'fas fa-map-pin' ),
         ];
 
         return wp_json_encode( $args, JSON_HEX_QUOT | JSON_HEX_APOS | JSON_HEX_AMP );

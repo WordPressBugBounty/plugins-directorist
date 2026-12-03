@@ -124,15 +124,46 @@ if ( ! class_exists( 'ATBDP_Permalink' ) ) :
         }
 
         /**
-         * It returns the link to the custom search archive page of ATBDP
-         * @return string
+         * Validate an explicit account return URL without a cross-origin redirect.
+         *
+         * @param mixed $url Return URL, or null to read the account page query.
+         * @return string Valid same-origin URL, otherwise an empty string.
          */
+        public static function get_authentication_return_url( $url = null ) {
+            if ( null === $url ) {
+                // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- A return destination grants no access.
+                $url = isset( $_GET['redirect_to'] ) && is_string( $_GET['redirect_to'] ) ? esc_url_raw( wp_unslash( $_GET['redirect_to'] ) ) : '';
+            }
+
+            if ( ! is_string( $url ) || '' === $url || preg_match( '/[\x00-\x20\x7f]/', $url ) ) {
+                return '';
+            }
+
+            $url    = wp_validate_redirect( $url, '' );
+            $target = wp_parse_url( $url );
+            $home   = wp_parse_url( home_url( '/' ) );
+
+            if ( ! $target || empty( $target['host'] ) || isset( $target['user'] ) || isset( $target['pass'] )
+                || strtolower( $target['host'] ) !== strtolower( $home['host'] )
+                || ( $target['scheme'] ?? '' ) !== ( $home['scheme'] ?? '' )
+                || ( $target['port'] ?? null ) !== ( $home['port'] ?? null ) ) {
+                return '';
+            }
+
+            return $url;
+        }
+
         public static function get_login_redirection_page_link() {
             // The account page resumes the submission for the user who signs in.
             $account_page_id = (int) get_directorist_option( 'signin_signup_page' );
             // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Navigation flags only select the local login destination.
             if ( $account_page_id && is_page( $account_page_id ) && ( isset( $_GET['guest_listing_submitted'] ) || isset( $_GET['guest_listing_continue'] ) ) ) {
                 return self::get_signin_signup_page_link( [ 'guest_listing_continue' => 1 ] );
+            }
+
+            $return_url = self::get_authentication_return_url();
+            if ( $return_url ) {
+                return apply_filters( 'atbdp_login_redirection_page_url', $return_url, get_directorist_option( 'redirection_after_login', 'previous_page' ) );
             }
 
             // Check if has temp redirect url

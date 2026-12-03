@@ -11,6 +11,12 @@ $user_email           = isset( $_GET['user'] ) ? sanitize_email( wp_unslash( bas
 $key                  = isset( $_GET['key'] ) ? sanitize_text_field( wp_unslash( $_GET['key'] ) ) : '';
 $registration_success = false;
 $pending_error        = isset( $_GET['pending_registration_error'] ) ? sanitize_key( wp_unslash( $_GET['pending_registration_error'] ) ) : '';
+$return_url           = ATBDP_Permalink::get_authentication_return_url();
+$account_query        = ATBDP_Permalink::get_selected_plan_query_args();
+
+if ( $return_url ) {
+    $account_query['redirect_to'] = rawurlencode( $return_url );
+}
 
 if ( ! empty( $_GET['registration_status'] ) ) {
     $active_form          = 'signin';
@@ -38,7 +44,7 @@ if ( ! empty( $_GET['registration_status'] ) ) {
                     <?php if ( ! empty( $_GET['pending_registration_verified'] ) && empty( $_GET['password_reset'] ) ) : ?>
                         <p class="directorist-alert directorist-alert-success">
                             <?php
-                            $login_url = ATBDP_Permalink::get_signin_signup_page_link( ATBDP_Permalink::get_selected_plan_query_args() );
+                            $login_url = ATBDP_Permalink::get_signin_signup_page_link( $account_query );
                             echo wp_kses(
                                 sprintf(
                                     __( 'Email verification successful. Please <a href="%s">click here to login</a>.', 'directorist' ),
@@ -99,6 +105,7 @@ if ( ! empty( $_GET['registration_status'] ) ) {
                                     ? [ 'guest_listing_continue' => 1 ]
                                     : [];
                                 $pending_guest    = $login_args && get_user_meta( $user->ID, 'directorist_user_email_unverified', true );
+                                $login_args       = $login_args ? $login_args : $account_query;
                                 $password_changed = false;
 
                                 if ( ! empty( $_POST['directorist_reset_password'] ) && directorist_verify_nonce( 'directorist-reset-password-nonce', 'reset_password' ) ) :
@@ -151,7 +158,7 @@ if ( ! empty( $_GET['registration_status'] ) ) {
                                         <?php echo wp_kses(
                                             sprintf(
                                                 __( 'Email verification successful. Please <a href="%s">click here to login</a>.', 'directorist' ),
-                                                esc_url( ATBDP_Permalink::get_signin_signup_page_link() )
+                                                esc_url( ATBDP_Permalink::get_signin_signup_page_link( $login_args ) )
                                             ), [ 'a' => [ 'href' => [] ] ] 
                                         ); ?>
                                     </div>
@@ -233,6 +240,11 @@ if ( ! empty( $_GET['registration_status'] ) ) {
                                 $subject   = esc_html( sprintf( __( '[%s] Reset Your Password', 'directorist' ), get_option( 'blogname', 'display' ) ) );
                                 $title     = esc_html__( 'Password Reset Request', 'directorist' );
                                 $site_name = wp_specialchars_decode( get_option( 'blogname' ), ENT_QUOTES );
+                                $password_reset_url = directorist_password_reset_url( $user, true );
+
+                                if ( $account_query ) {
+                                    $password_reset_url = add_query_arg( $account_query, $password_reset_url );
+                                }
 
                                 /* translators: %1$s: site name, %1$s: user name, %3$s: password reset link */
                                 $message = sprintf(
@@ -246,7 +258,7 @@ if ( ! empty( $_GET['registration_status'] ) ) {
                                     ),
                                     $site_name,
                                     $user->user_login,
-                                    esc_url( directorist_password_reset_url( $user, true ) )
+                                    esc_url( $password_reset_url )
                                 );
 
                                 $message = wp_kses(
@@ -331,6 +343,9 @@ if ( ! empty( $_GET['registration_status'] ) ) {
                         <p style="padding: 20px; display:none;" class="alert-danger directorist-register-error"><?php directorist_icon( 'las la-exclamation-triangle' ); ?></p>
                     </div>
                     <form action="#" method="post" class="directorist__authentication__signup">
+                        <?php if ( $return_url ) : ?>
+                            <input type="hidden" name="redirect_to" value="<?php echo esc_attr( $return_url ); ?>">
+                        <?php endif; ?>
                         <div class="directorist-form-group directorist-mb-35">
                             <label for="directorist__authentication__signup__username"><?php echo esc_html( $username ); ?> <strong class="directorist-form-required">*</strong></label>
                             <input id="directorist__authentication__signup__username" class="directorist-form-element" type="text" name="username" minlength="4" maxlength="60" value="<?php echo isset( $_REQUEST['username'] ) ? esc_attr( sanitize_text_field( wp_unslash( $_REQUEST['username'] ) ) ) : ''; ?>" required>

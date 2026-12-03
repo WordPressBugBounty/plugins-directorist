@@ -100,8 +100,22 @@ class Checkout_Controller extends Abstract_Controller {
     }
 
     public function checkout( WP_REST_Request $request ) {
+        $dto = null;
+
         try {
             $checkout_type = $request->get_param( 'checkout_type' );
+
+            /**
+             * Allows checkout providers to resume an existing order before creating another.
+             *
+             * @param string          $redirect_url Existing order checkout URL, or an empty string.
+             * @param WP_REST_Request $request      Checkout request.
+             */
+            $redirect_url = apply_filters( 'directorist_checkout_redirect_url', '', $request );
+
+            if ( $redirect_url ) {
+                return rest_ensure_response( [ 'redirect_url' => $redirect_url ] );
+            }
 
             do_action( 'directorist_checkout_validation', $checkout_type, $request );
 
@@ -135,7 +149,7 @@ class Checkout_Controller extends Abstract_Controller {
                 $order = $repository->get_by_id( $dto->get_id() );
 
                 if ( ! $order ) {
-                    return new WP_Error( 'rest_not_found', __( 'Order not found.', 'directorist' ) );
+                    return $this->prepare_checkout_error( new WP_Error( 'rest_not_found', __( 'Order not found.', 'directorist' ) ), $dto, $request );
                 }
 
                 $dto = $repository->to_dto( $order );
@@ -158,13 +172,13 @@ class Checkout_Controller extends Abstract_Controller {
                 $payment_gateway = $request->get_param( 'payment_gateway' );
 
                 if ( ! $payment_gateway ) {
-                    return new WP_Error( 'rest_empty_value', __( 'Payment gateway is required.', 'directorist' ) );
+                    return $this->prepare_checkout_error( new WP_Error( 'rest_empty_value', __( 'Payment gateway is required.', 'directorist' ) ), $dto, $request );
                 }
 
                 $payment_processors = directorist_get_payment_processors();
 
                 if ( ! isset( $payment_processors[ $payment_gateway ] ) || ! isset( $review['choices'][$payment_gateway] ) ) {
-                    return new WP_Error( 'rest_invalid_value', __( 'Invalid payment gateway.', 'directorist' ) );
+                    return $this->prepare_checkout_error( new WP_Error( 'rest_invalid_value', __( 'Invalid payment gateway.', 'directorist' ) ), $dto, $request );
                 }
 
                 /**
@@ -173,7 +187,7 @@ class Checkout_Controller extends Abstract_Controller {
                 $processor_instance = directorist_make( $payment_processors[ $payment_gateway ], __( 'Invalid payment gateway.', 'directorist' ) );
 
                 if ( ! $processor_instance instanceof PaymentInterface ) {
-                    return new WP_Error( 'rest_invalid_value', __( 'Invalid payment gateway.', 'directorist' ) );
+                    return $this->prepare_checkout_error( new WP_Error( 'rest_invalid_value', __( 'Invalid payment gateway.', 'directorist' ) ), $dto, $request );
                 }
 
                 do_action( 'directorist_checkout_validate_payment_processor', $processor_instance, $dto, $checkout_type, $request );
@@ -234,11 +248,22 @@ class Checkout_Controller extends Abstract_Controller {
             );
         } catch ( Exception $e ) {
             if ( in_array( $e->getCode(), [ 400, 403 ], true ) ) {
-                return new WP_Error( 'rest_error', $e->getMessage(), [ 'status' => $e->getCode() ] );
+                return $this->prepare_checkout_error( new WP_Error( 'rest_error', $e->getMessage(), [ 'status' => $e->getCode() ] ), $dto, $request );
             }
 
-            return new WP_Error( 'rest_error', $e->getMessage() );
+            return $this->prepare_checkout_error( new WP_Error( 'rest_error', $e->getMessage() ), $dto, $request );
         }
+    }
+
+    protected function prepare_checkout_error( WP_Error $error, ?OrderDTO $dto, WP_REST_Request $request ): WP_Error {
+        /**
+         * Filters a checkout error after an order may have been persisted.
+         *
+         * @param WP_Error        $error   Original checkout error.
+         * @param OrderDTO|null   $dto     Order context, if checkout reached order preparation.
+         * @param WP_REST_Request $request Checkout request.
+         */
+        return apply_filters( 'directorist_checkout_error', $error, $dto, $request );
     }
 
     private function pay_order( PaymentInterface $processor, OrderDTO $order, array $params = [] ): ?string {

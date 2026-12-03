@@ -34,10 +34,30 @@ class FeaturedListingCheckout {
         add_filter( 'directorist_checkout_subtotal', [$this, 'handle_checkout_subtotal'], 10, 3 );
         add_action( 'directorist_checkout_create_order', [$this, 'handle_checkout_create_order'], 10, 3 );
         add_filter( 'directorist_checkout_product_name', [$this, 'handle_checkout_product_name'], 10, 2 );
+        add_filter( 'directorist_insert_listing_data', [ $this, 'handle_listing_submission_status' ], 10, 2 );
+        add_filter( 'directorist_update_listing_data', [ $this, 'handle_listing_submission_status' ], 10, 2 );
         add_filter( 'directorist_ajax_listing_submission_response', [ $this, 'handle_listing_submission_response_data' ], 10, 2 );
         add_filter( 'directorist_listing_update_args_after_preview', [ $this, 'handle_listing_status_after_preview' ], 10, 2 );
-        add_action( 'atbdp_listing_updated', [ $this, 'clear_pending_publication' ] );
         add_action( 'atbdp_before_renewal', [ $this, 'clear_pending_publication' ] );
+    }
+
+    public function handle_listing_submission_status( array $data, array $request ): array {
+        $listing_id  = (int) ( $data['ID'] ?? 0 );
+        $post_status = $data['post_status'] ?? '';
+
+        if ( 'publish' === $post_status
+            && 'featured' === ( $request['listing_type'] ?? '' )
+            && directorist_is_featured_listing_enabled( [ 'type' => 'featured_listing_checkout' ] )
+            && ( ! $listing_id || ! directorist_order_repository()->listing_has_paid_featured_order( $listing_id ) ) ) {
+            // Save the original eligibility together with the pending status.
+            $data['meta_input'][ self::PUBLISH_AFTER_PAYMENT_META_KEY ] = '1';
+            $data['post_status'] = 'pending';
+        } elseif ( $listing_id && ( 'pending' === $post_status || metadata_exists( 'post', $listing_id, self::PUBLISH_AFTER_PAYMENT_META_KEY ) ) ) {
+            // An edit can invalidate an earlier payment hold.
+            $data['meta_input'][ self::PUBLISH_AFTER_PAYMENT_META_KEY ] = '0';
+        }
+
+        return $data;
     }
 
     public function handle_listing_submission_response_data( array $data, array $request ) {
@@ -58,10 +78,15 @@ class FeaturedListingCheckout {
             return $data;
         }
 
-        update_post_meta( $listing_id, self::PUBLISH_AFTER_PAYMENT_META_KEY, 'publish' === get_post_status( $listing_id ) ? '1' : '0' );
+        $post_status = get_post_status( $listing_id );
+        if ( 'pending' !== $post_status || ! metadata_exists( 'post', $listing_id, self::PUBLISH_AFTER_PAYMENT_META_KEY ) ) {
+            update_post_meta( $listing_id, self::PUBLISH_AFTER_PAYMENT_META_KEY, 'publish' === $post_status ? '1' : '0' );
+        }
 
         directorist_set_listing_featured( $listing_id, false );
-        directorist_set_listing_status( $listing_id, 'pending' );
+        if ( 'pending' !== $post_status ) {
+            directorist_set_listing_status( $listing_id, 'pending' );
+        }
 
         $data['redirect_url'] = directorist_get_checkout_page_url( self::CHECKOUT_TYPE, [ 'listing_id' => $listing_id ] );
         $data['need_payment'] = true;

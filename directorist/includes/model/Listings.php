@@ -826,6 +826,52 @@ class Directorist_Listings {
         return DB::get_listings_data( $this->query_args );
     }
 
+    /**
+     * Extend marked scalar choice clauses with a case-only fallback.
+     */
+    public static function add_legacy_choice_case_to_meta_sql( $sql, $queries, $type, $primary_table, $primary_id_column, $context ) {
+        if ( 'post' !== $type || ! $context instanceof \WP_Query || ! $context->meta_query ) {
+            return $sql;
+        }
+
+        global $wpdb;
+
+        foreach ( $context->meta_query->get_clauses() as $clause ) {
+            $legacy_values = $clause['directorist_legacy_case_values'] ?? [];
+            if ( ! $legacy_values || 'IN' !== $clause['compare'] || 'BINARY' !== $clause['cast']
+                || empty( $clause['value'] ) || ! is_array( $clause['value'] ) ) {
+                continue;
+            }
+
+            // Extensions can change the exact values before WordPress builds the query.
+            $exact_values  = array_filter( $clause['value'], 'is_scalar' );
+            $legacy_values = array_values( array_intersect( $legacy_values, directorist_get_folded_choice_values( $exact_values ) ) );
+            if ( ! $legacy_values ) {
+                continue;
+            }
+
+            $alias               = $clause['alias'];
+            $exact_placeholders  = implode( ',', array_fill( 0, count( $clause['value'] ), '%s' ) );
+            $legacy_placeholders = implode( ',', array_fill( 0, count( $legacy_values ), '%s' ) );
+            // Use WordPress's generated alias and retain the exact comparison for this meta key.
+            // phpcs:disable WordPress.DB.PreparedSQL.InterpolatedNotPrepared, WordPress.DB.PreparedSQL.NotPrepared
+            $exact  = $wpdb->prepare( "CAST($alias.meta_value AS BINARY) IN ($exact_placeholders)", $clause['value'] );
+            $key    = $wpdb->prepare( "$alias.meta_key = %s", $clause['key'] );
+            // CAST AS CHAR uses the connection collation for both stored values and configured choices.
+            $legacy = $wpdb->prepare(
+                "CAST(LOWER(CAST($alias.meta_value AS CHAR)) AS BINARY) IN ($legacy_placeholders)
+                    AND CAST(CAST($alias.meta_value AS CHAR) AS BINARY) = CAST($alias.meta_value AS BINARY)",
+                $legacy_values
+            );
+            // phpcs:enable WordPress.DB.PreparedSQL.InterpolatedNotPrepared, WordPress.DB.PreparedSQL.NotPrepared
+
+            // Compare the folded bytes to avoid accent and padding equivalences from the column collation.
+            $sql['where'] = str_replace( "$key AND $exact", "$key AND ($exact OR ($legacy))", $sql['where'] );
+        }
+
+        return $sql;
+    }
+
     public function parse_query_args() {
         $args = [
             'post_type'      => ATBDP_POST_TYPE,
@@ -1043,6 +1089,12 @@ class Directorist_Listings {
                                 'compare' => 'REGEXP',
                             ],
                         ];
+                    } else {
+                        $legacy_values = directorist_get_legacy_choice_search_values( $choice_fields[ $key ], $choice_values );
+                        if ( $legacy_values ) {
+                            $meta_query['directorist_legacy_case_values'] = $legacy_values;
+                            add_filter( 'get_meta_sql', [ self::class, 'add_legacy_choice_case_to_meta_sql' ], 10, 6 );
+                        }
                     }
                 } elseif ( is_array( $values ) ) {
                     if ( count( $values ) > 1 ) {
@@ -1066,6 +1118,13 @@ class Directorist_Listings {
                             'compare' => 'LIKE'
                         ];
                     }
+                } elseif ( isset( $choice_fields[ $key ] ) ) {
+                    $meta_query = [
+                        'key'     => '_' . $key,
+                        'value'   => sanitize_text_field( $values ),
+                        'compare' => '=',
+                        'type'    => 'BINARY',
+                    ];
                 } else {
                     $field_type = str_replace( 'custom-', '', $key );
                     $field_type = preg_replace( '/([!^0-9])|(-)/', '', $field_type ); //replaces any additional numbering to just keep the field name, for example if previous line gives us "text-2", this line makes it "text"

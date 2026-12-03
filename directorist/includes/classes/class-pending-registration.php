@@ -168,6 +168,7 @@ class Pending_Registration {
         $verification_url = $this->get_verification_url( $raw_token );
 
         unset( $profile_data['password'], $profile_data['user_login'], $profile_data['user_email'] );
+        $profile_data['redirect_to'] = ATBDP_Permalink::get_authentication_return_url( $profile_data['redirect_to'] ?? '' );
 
         $inserted = $wpdb->insert(
             $this->table_name,
@@ -456,6 +457,7 @@ class Pending_Registration {
             'user_id'            => (int) $user_id,
             'user_email'         => $row['user_email'],
             'generated_password' => ! empty( $profile_data['generated_password'] ),
+            'redirect_to'        => ATBDP_Permalink::get_authentication_return_url( $profile_data['redirect_to'] ?? '' ),
             'selected_plan'      => ATBDP_Permalink::get_selected_plan_query_args( isset( $profile_data['selected_plan'] ) ? $profile_data['selected_plan'] : [] ),
         ];
     }
@@ -498,6 +500,10 @@ class Pending_Registration {
                     'pending_registration_verified' => 1,
                 ];
             }
+        }
+
+        if ( ! empty( $result['redirect_to'] ) ) {
+            $query_args['redirect_to'] = rawurlencode( $result['redirect_to'] );
         }
 
         if ( ! empty( $result['selected_plan'] ) ) {

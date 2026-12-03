@@ -44,6 +44,8 @@
 			"enum": ["avatar", "avatar_and_name", "icon", "icon_and_name"],
 			"default": "avatar"
 		},
+		"transparentLoggedInBackground": { "type": "boolean", "default": false },
+		"loggedInTextColor": { "type": "string", "default": "" },
 		"avatarSource": {
 			"type": "string",
 			"enum": ["user", "image"],

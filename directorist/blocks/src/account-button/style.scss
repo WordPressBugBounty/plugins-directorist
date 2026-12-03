@@ -39,6 +39,11 @@ $blocks-block__margin: 0.5em;
     padding: 0;
   }
 
+  &.directorist-account-block__trigger--transparent {
+    // Override inline background colors and gradients from block styles.
+    background: transparent !important;
+  }
+
   .directorist-modal-trigger__icon,
   .directorist-modal-trigger__custom-icon,
   .directorist-modal-trigger__editor-icon {

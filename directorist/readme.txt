@@ -5,7 +5,7 @@ Tags: business directory, listings, classifieds, directory plugin, directory
 Requires at least: 4.6
 Tested up to: 7.1
 Requires PHP: 7.0
-Stable tag: 8.12.2
+Stable tag: 8.12.3
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -299,6 +299,28 @@ Directorist is developer-friendly with plenty of hooks and filters. You can exte
 Directorist comes with an AI-powered directory builder. Use the Create with AI option, provide directory name, location and AI will build the directory for you.
 
 == Changelog ==
+
+= 8.12.3 - Dec 2, 2026 =
+
+**Improved**
+
+- Added support for recovering pending checkout after payment errors and clearer Pay and Cancel actions in Order History.
+- Moved the OpenStreetMap current location control inside the Address field.
+
+**Security**
+
+- Prevented stored XSS vulnerabilities in listing maps and sliders.
+
+**Fixed**
+
+- OpenStreetMap pins disappearing when using current location in listing forms.
+- Search dropdown arrows not responding to taps and clear controls displaying incorrectly.
+- Pricing search fields losing their clear control after closing the dropdown.
+- Return destinations being lost during registration, email verification, password recovery, and login.
+- Premature listing publication emails and missing bank transfer confirmations for Featured listing orders.
+- Missing publication notifications after submitting listings through preview.
+- PHP deprecation warnings when optional listing descriptions are omitted from REST API submissions.
+- Legacy custom field values not matching in search and edit forms.
 
 = 8.12.2 - Nov 27, 2026 =
 

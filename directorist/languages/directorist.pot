@@ -6,7 +6,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-27 04:42+0000\n"
+"POT-Creation-Date: 2026-12-02 05:53+0000\n"
 "X-Poedit-Basepath: ..\n"
 "X-Poedit-KeywordsList: __;_e;_ex:1,2c;_n:1,2;_n_noop:1,2;_nx:1,2,4c;_nx_noop:1,2,3c;_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c\n"
 "X-Poedit-SearchPath-0: .\n"
@@ -115,20 +115,20 @@ msgstr ""
 msgid "Sign Up"
 msgstr ""
 
-#: ../blocks/templates/login.php:46, ../templates/account/login-registration-form.php:70
+#: ../blocks/templates/login.php:46, ../templates/account/login-registration-form.php:76
 msgid "Thank you for signing up! To complete the registration, please verify your email address by clicking on the link we have sent to your email.<br><br>If you didn't find the verification email, please check your spam folder. If you still can't find it, click on the <a href='%s'>Resend confirmation email</a> to have a new email sent to you."
 msgstr ""
 
-#: ../blocks/templates/login.php:53, ../templates/account/login-registration-form.php:77
+#: ../blocks/templates/login.php:53, ../templates/account/login-registration-form.php:83
 msgid "Thank you for requesting a new verification email. Please check your inbox and verify to complete the registration.<br><br>If you still can't find it, please check your spam folder. And please contact if you are still having trouble."
 msgstr ""
 
 #. translators: %s: site name
-#: ../blocks/templates/login.php:220, ../templates/account/login-registration-form.php:233
+#: ../blocks/templates/login.php:220, ../templates/account/login-registration-form.php:240
 msgid "[%s] Reset Your Password"
 msgstr ""
 
-#: ../blocks/templates/login.php:221, ../templates/account/login-registration-form.php:234
+#: ../blocks/templates/login.php:221, ../templates/account/login-registration-form.php:241
 msgid "Password Reset Request"
 msgstr ""
 
@@ -142,47 +142,47 @@ msgid ""
 "						If this was a mistake, just ignore this email and nothing will happen."
 msgstr ""
 
-#: ../blocks/templates/login.php:255, ../templates/account/login-registration-form.php:271
+#: ../blocks/templates/login.php:255, ../templates/account/login-registration-form.php:283
 msgid "Something went wrong, unable to send the password reset email. If the issue persists please contact with the site administrator."
 msgstr ""
 
-#: ../blocks/templates/login.php:253, ../templates/account/login-registration-form.php:267
+#: ../blocks/templates/login.php:253, ../templates/account/login-registration-form.php:279
 msgid "A password reset email has been sent to the email address on file for your account, but may take several minutes to show up in your inbox."
 msgstr ""
 
-#: ../blocks/templates/login.php:216, ../templates/account/login-registration-form.php:229
+#: ../blocks/templates/login.php:216, ../templates/account/login-registration-form.php:236
 msgid "There is no user registered with that email address."
 msgstr ""
 
-#: ../blocks/templates/login.php:214, ../templates/account/login-registration-form.php:227
+#: ../blocks/templates/login.php:214, ../templates/account/login-registration-form.php:234
 msgid "Invalid e-mail address."
 msgstr ""
 
-#: ../blocks/templates/login.php:212, ../templates/account/login-registration-form.php:225
+#: ../blocks/templates/login.php:212, ../templates/account/login-registration-form.php:232
 msgid "Email address cannot be empty."
 msgstr ""
 
-#: ../blocks/templates/login.php:261, ../templates/account/login-registration-form.php:277
+#: ../blocks/templates/login.php:261, ../templates/account/login-registration-form.php:289
 msgid "<strong>ERROR: </strong> %s"
 msgstr ""
 
-#: ../blocks/templates/login.php:92, ../templates/account/login-registration-form.php:123
+#: ../blocks/templates/login.php:92, ../templates/account/login-registration-form.php:130
 msgid "Password changed successfully. Please <a href=\"%s\">click here to login</a>."
 msgstr ""
 
-#: ../blocks/templates/login.php:82, ../templates/account/login-registration-form.php:112
+#: ../blocks/templates/login.php:82, ../templates/account/login-registration-form.php:119
 msgid "Passwords do not match!"
 msgstr ""
 
-#: ../blocks/templates/login.php:80, ../templates/account/login-registration-form.php:110
+#: ../blocks/templates/login.php:80, ../templates/account/login-registration-form.php:117
 msgid "Passwords cannot be empty."
 msgstr ""
 
-#: ../blocks/templates/login.php:115, ../templates/account/login-registration-form.php:44, ../templates/account/login-registration-form.php:153
+#: ../blocks/templates/login.php:115, ../templates/account/login-registration-form.php:50, ../templates/account/login-registration-form.php:160
 msgid "Email verification successful. Please <a href=\"%s\">click here to login</a>."
 msgstr ""
 
-#: ../blocks/templates/login.php:64, ../templates/account/login-registration-form.php:88
+#: ../blocks/templates/login.php:64, ../templates/account/login-registration-form.php:94
 msgid "Sorry! user not found"
 msgstr ""
 
@@ -230,7 +230,7 @@ msgstr ""
 msgid "Already have an account? Please login"
 msgstr ""
 
-#: ../blocks/templates/registration.php:37, ../blocks/templates/registration.php:67, ../blocks/templates/registration.php:59, ../blocks/templates/signin-signup.php:34, ../includes/helper-functions.php:901, ../includes/classes/class-helper.php:541, ../includes/model/Account.php:55, ../templates/account/login-registration-form.php:322, ../templates/account/login-registration-form.php:314
+#: ../blocks/templates/registration.php:37, ../blocks/templates/registration.php:67, ../blocks/templates/registration.php:59, ../blocks/templates/signin-signup.php:34, ../includes/helper-functions.php:901, ../includes/classes/class-helper.php:541, ../includes/model/Account.php:55, ../templates/account/login-registration-form.php:334, ../templates/account/login-registration-form.php:326
 msgid "Here"
 msgstr ""
 
@@ -254,7 +254,7 @@ msgstr ""
 msgid " Registration completed. Please check your email for confirmation."
 msgstr ""
 
-#: ../blocks/templates/registration.php:67, ../templates/account/login-registration-form.php:322
+#: ../blocks/templates/registration.php:67, ../templates/account/login-registration-form.php:334
 msgid "Or click %s to login."
 msgstr ""
 
@@ -262,7 +262,7 @@ msgstr ""
 msgid " Go to your inbox or spam/junk and get your password."
 msgstr ""
 
-#: ../blocks/templates/registration.php:59, ../templates/account/login-registration-form.php:314
+#: ../blocks/templates/registration.php:59, ../templates/account/login-registration-form.php:326
 msgid "Click %s to login."
 msgstr ""
 
@@ -540,7 +540,7 @@ msgstr ""
 msgid "Guest"
 msgstr ""
 
-#: ../includes/directorist-directory-functions.php:228, ../includes/classes/class-featured-listing-checkout.php:117, ../includes/classes/class-featured-listing-checkout.php:123, ../includes/review/class-comment-form-processor.php:45, ../includes/review/class-comment-form-renderer.php:54, ../includes/review/class-comment-form-renderer.php:63, ../includes/rest-api/Version1/class-listings-actions-controller.php:112
+#: ../includes/directorist-directory-functions.php:228, ../includes/classes/class-featured-listing-checkout.php:142, ../includes/classes/class-featured-listing-checkout.php:148, ../includes/review/class-comment-form-processor.php:45, ../includes/review/class-comment-form-renderer.php:54, ../includes/review/class-comment-form-renderer.php:63, ../includes/rest-api/Version1/class-listings-actions-controller.php:112
 msgid "Invalid listing id."
 msgstr ""
 
@@ -810,7 +810,7 @@ msgstr ""
 msgid "Please make sure you selected the user type."
 msgstr ""
 
-#: ../includes/helper-functions.php:3383, ../includes/classes/class-user.php:890
+#: ../includes/helper-functions.php:3383, ../includes/classes/class-user.php:901
 msgid "Username too long. A maximum of 60 characters is allowed."
 msgstr ""
 
@@ -818,11 +818,11 @@ msgstr ""
 msgid "A verification request is already pending. Please check your email or use the resend link."
 msgstr ""
 
-#: ../includes/helper-functions.php:3385, ../includes/classes/class-pending-registration.php:527, ../includes/classes/class-pending-registration.php:598
+#: ../includes/helper-functions.php:3385, ../includes/classes/class-pending-registration.php:533, ../includes/classes/class-pending-registration.php:604
 msgid "Too many registration requests. Please try again in one hour."
 msgstr ""
 
-#: ../includes/helper-functions.php:3386, ../includes/classes/class-pending-registration.php:215, ../includes/classes/class-pending-registration.php:306, ../includes/classes/class-pending-registration.php:529
+#: ../includes/helper-functions.php:3386, ../includes/classes/class-pending-registration.php:216, ../includes/classes/class-pending-registration.php:307, ../includes/classes/class-pending-registration.php:535
 msgid "The verification email could not be sent. Please try again later."
 msgstr ""
 
@@ -850,7 +850,7 @@ msgstr ""
 msgid "Expired"
 msgstr ""
 
-#: ../includes/helper-functions.php:3748, ../includes/classes/class-metabox.php:215, ../templates/dashboard/tab-my-listings.php:34
+#: ../includes/helper-functions.php:3748, ../includes/classes/class-metabox.php:217, ../templates/dashboard/tab-my-listings.php:34
 msgid "Rejected"
 msgstr ""
 
@@ -889,7 +889,7 @@ msgstr ""
 msgid "Your review has been received. It requires admin approval to publish."
 msgstr ""
 
-#: ../includes/asset-loader/localized_data.php:111
+#: ../includes/asset-loader/localized_data.php:111, ../templates/listing-form/fields/address.php:28, ../templates/listing-form/fields/address.php:29
 msgid "Use Current Location"
 msgstr ""
 
@@ -2105,7 +2105,7 @@ msgstr ""
 msgid "Developer tools"
 msgstr ""
 
-#: ../includes/asset-loader/settings-i18n.php:225, ../includes/classes/class-custom-post.php:507, ../includes/classes/class-custom-post.php:771, ../includes/classes/class-custom-taxonomy.php:298, ../includes/classes/class-custom-taxonomy.php:359, ../includes/classes/class-custom-taxonomy.php:460, ../includes/classes/class-custom-taxonomy.php:502, ../includes/classes/class-custom-taxonomy.php:657, ../includes/classes/class-custom-taxonomy.php:670, ../includes/classes/class-extension-recommendations.php:311, ../includes/classes/class-metabox.php:427, ../views/admin-templates/theme-extensions/theme-extension.php:1464, ../views/admin-templates/theme-extensions/theme-extension.php:1612
+#: ../includes/asset-loader/settings-i18n.php:225, ../includes/classes/class-custom-post.php:507, ../includes/classes/class-custom-post.php:771, ../includes/classes/class-custom-taxonomy.php:298, ../includes/classes/class-custom-taxonomy.php:359, ../includes/classes/class-custom-taxonomy.php:460, ../includes/classes/class-custom-taxonomy.php:502, ../includes/classes/class-custom-taxonomy.php:657, ../includes/classes/class-custom-taxonomy.php:670, ../includes/classes/class-extension-recommendations.php:311, ../includes/classes/class-metabox.php:429, ../views/admin-templates/theme-extensions/theme-extension.php:1464, ../views/admin-templates/theme-extensions/theme-extension.php:1612
 msgid "Directory"
 msgstr ""
 
@@ -3961,11 +3961,11 @@ msgstr ""
 msgid "Terms & Privacy is required"
 msgstr ""
 
-#: ../includes/classes/class-add-listing.php:504, ../includes/classes/class-submission-controller.php:914
+#: ../includes/classes/class-add-listing.php:504, ../includes/classes/class-submission-controller.php:916
 msgid "Your listing submission is completed! Redirecting..."
 msgstr ""
 
-#: ../includes/classes/class-add-listing.php:526, ../includes/classes/class-submission-controller.php:918
+#: ../includes/classes/class-add-listing.php:526, ../includes/classes/class-submission-controller.php:920
 msgid "Payment required! Redirecting to checkout..."
 msgstr ""
 
@@ -5042,11 +5042,11 @@ msgstr ""
 msgid "View Count"
 msgstr ""
 
-#: ../includes/classes/class-custom-post.php:540, ../includes/classes/class-metabox.php:372, ../views/admin-templates/listing-form/expiration-featured-fields.php:10
+#: ../includes/classes/class-custom-post.php:540, ../includes/classes/class-metabox.php:374, ../views/admin-templates/listing-form/expiration-featured-fields.php:10
 msgid "Expiration"
 msgstr ""
 
-#: ../includes/classes/class-custom-post.php:541, ../includes/classes/class-metabox.php:373, ../views/admin-templates/listing-form/expiration-featured-fields.php:11
+#: ../includes/classes/class-custom-post.php:541, ../includes/classes/class-metabox.php:375, ../views/admin-templates/listing-form/expiration-featured-fields.php:11
 msgid "Date & Time"
 msgstr ""
 
@@ -5517,11 +5517,11 @@ msgstr ""
 msgid "Click Here"
 msgstr ""
 
-#: ../includes/classes/class-email.php:168, ../includes/classes/class-email.php:1537
+#: ../includes/classes/class-email.php:168, ../includes/classes/class-email.php:1540
 msgid "Confirm Email Address"
 msgstr ""
 
-#: ../includes/classes/class-email.php:169, ../includes/classes/class-email.php:1537
+#: ../includes/classes/class-email.php:169, ../includes/classes/class-email.php:1540
 msgid "Set Password And Confirm Email Address"
 msgstr ""
 
@@ -5694,51 +5694,51 @@ msgid ""
 "                        "
 msgstr ""
 
-#: ../includes/classes/class-email.php:778, ../includes/classes/class-settings-panel.php:3648
+#: ../includes/classes/class-email.php:781, ../includes/classes/class-settings-panel.php:3648
 msgid "[==SITE_NAME==] The Listing #==LISTING_ID== has been published on your website"
 msgstr ""
 
-#: ../includes/classes/class-email.php:1070, ../includes/classes/class-settings-panel.php:3678
+#: ../includes/classes/class-email.php:1073, ../includes/classes/class-settings-panel.php:3678
 msgid "[==SITE_NAME==] The Listing #==LISTING_ID== has been renewed on your website"
 msgstr ""
 
-#: ../includes/classes/class-email.php:1169, ../includes/classes/class-settings-panel.php:3668
+#: ../includes/classes/class-email.php:1172, ../includes/classes/class-settings-panel.php:3668
 msgid "[==SITE_NAME==] A Listing has been deleted [ID#: ==LISTING_ID==] on your website"
 msgstr ""
 
-#: ../includes/classes/class-email.php:1180
+#: ../includes/classes/class-email.php:1183
 msgid "[==SITE_NAME==] New Author Request"
 msgstr ""
 
-#: ../includes/classes/class-email.php:1225, ../includes/classes/class-settings-panel.php:3688
+#: ../includes/classes/class-email.php:1228, ../includes/classes/class-settings-panel.php:3688
 msgid "[==SITE_NAME==] You have a new order #==ORDER_ID== on your website"
 msgstr ""
 
-#: ../includes/classes/class-email.php:1270, ../includes/classes/class-settings-panel.php:3698
+#: ../includes/classes/class-email.php:1273, ../includes/classes/class-settings-panel.php:3698
 msgid "[==SITE_NAME==] Payment Notification : Order #==ORDER_ID== Completed"
 msgstr ""
 
-#: ../includes/classes/class-email.php:1312, ../includes/classes/class-settings-panel.php:3638
+#: ../includes/classes/class-email.php:1315, ../includes/classes/class-settings-panel.php:3638
 msgid "[==SITE_NAME==] A new listing has been submitted on your website"
 msgstr ""
 
-#: ../includes/classes/class-email.php:1346
+#: ../includes/classes/class-email.php:1349
 msgid "[%s] Password Reset PIN"
 msgstr ""
 
-#: ../includes/classes/class-email.php:1377, ../includes/classes/class-settings-panel.php:3658
+#: ../includes/classes/class-email.php:1380, ../includes/classes/class-settings-panel.php:3658
 msgid "[==SITE_NAME==] The Listing #==LISTING_ID== has been edited on your website"
 msgstr ""
 
-#: ../includes/classes/class-email.php:1413, ../includes/classes/class-settings-panel.php:3984
+#: ../includes/classes/class-email.php:1416, ../includes/classes/class-settings-panel.php:3984
 msgid "Registration Confirmation!"
 msgstr ""
 
-#: ../includes/classes/class-email.php:1464, ../includes/classes/class-email.php:1518
+#: ../includes/classes/class-email.php:1467, ../includes/classes/class-email.php:1521
 msgid "Verify your email address"
 msgstr ""
 
-#: ../includes/classes/class-email.php:1466, ../includes/classes/class-email.php:1521
+#: ../includes/classes/class-email.php:1469, ../includes/classes/class-email.php:1524
 msgid "[==NAME==] Verify Your Email Address"
 msgstr ""
 
@@ -5822,7 +5822,7 @@ msgid "Untitled listing"
 msgstr ""
 
 #. translators: %s: Listing author display name.
-#: ../includes/classes/class-extension-activity.php:881, ../includes/classes/class-metabox.php:223
+#: ../includes/classes/class-extension-activity.php:881, ../includes/classes/class-metabox.php:225
 msgid "by %s"
 msgstr ""
 
@@ -6755,24 +6755,24 @@ msgstr ""
 msgid "You are not allowed to dismiss these setup steps."
 msgstr ""
 
-#: ../includes/classes/class-featured-listing-checkout.php:111
+#: ../includes/classes/class-featured-listing-checkout.php:136
 msgid "Listing ID is required."
 msgstr ""
 
-#: ../includes/classes/class-featured-listing-checkout.php:127, ../includes/classes/class-payment-checkout-service.php:65, ../includes/rest-api/Version1/class-checkout-controller.php:282
+#: ../includes/classes/class-featured-listing-checkout.php:152, ../includes/classes/class-payment-checkout-service.php:65, ../includes/rest-api/Version1/class-checkout-controller.php:307
 msgid "You do not have permission to pay for this listing."
 msgstr ""
 
-#: ../includes/classes/class-featured-listing-checkout.php:133
+#: ../includes/classes/class-featured-listing-checkout.php:158
 msgid "The featured listing price is not configured."
 msgstr ""
 
-#: ../includes/classes/class-featured-listing-checkout.php:299, ../templates/checkout/featured_listing-summary.php:15
+#: ../includes/classes/class-featured-listing-checkout.php:324, ../templates/checkout/featured_listing-summary.php:15
 msgid "Featured Listing"
 msgstr ""
 
 #. translators: %s is the listing title
-#: ../includes/classes/class-featured-listing-checkout.php:311
+#: ../includes/classes/class-featured-listing-checkout.php:336
 msgid "Featured Listing: %s"
 msgstr ""
 
@@ -6840,43 +6840,43 @@ msgstr ""
 msgid "Invalid or empty listing id."
 msgstr ""
 
-#: ../includes/classes/class-metabox.php:37, ../includes/classes/class-setup-wizard.php:48, ../includes/classes/class-setup-wizard.php:252, ../includes/classes/class-tools.php:219
+#: ../includes/classes/class-metabox.php:39, ../includes/classes/class-setup-wizard.php:48, ../includes/classes/class-setup-wizard.php:252, ../includes/classes/class-tools.php:219
 msgid "Invalid nonce!"
 msgstr ""
 
-#: ../includes/classes/class-metabox.php:52, ../includes/classes/class-submission-controller.php:563
+#: ../includes/classes/class-metabox.php:54, ../includes/classes/class-submission-controller.php:563
 msgid "You are not allowed to edit this listing."
 msgstr ""
 
-#: ../includes/classes/class-metabox.php:178
+#: ../includes/classes/class-metabox.php:180
 msgid "Listing Information"
 msgstr ""
 
-#: ../includes/classes/class-metabox.php:183
+#: ../includes/classes/class-metabox.php:185
 msgid "Moderation history"
 msgstr ""
 
-#: ../includes/classes/class-metabox.php:201
+#: ../includes/classes/class-metabox.php:203
 msgid "No moderation history available yet."
 msgstr ""
 
-#: ../includes/classes/class-metabox.php:209
+#: ../includes/classes/class-metabox.php:211
 msgid "Unknown date"
 msgstr ""
 
-#: ../includes/classes/class-metabox.php:338
+#: ../includes/classes/class-metabox.php:340
 msgid "admin"
 msgstr ""
 
-#: ../includes/classes/class-metabox.php:429
+#: ../includes/classes/class-metabox.php:431
 msgid "Select a directory..."
 msgstr ""
 
-#: ../includes/classes/class-payment-checkout-service.php:54, ../includes/classes/class-payment-checkout-service.php:135, ../includes/order/class-manual-payment-service.php:41, ../includes/repositories/refund-repository.php:132, ../includes/rest-api/Version1/class-checkout-controller.php:138, ../includes/rest-api/Version1/class-checkout-controller.php:270, ../includes/rest-api/Version2/class-order-transactions-controller.php:83, ../includes/modules/mcp/extensions/class-read-contributions.php:57, ../includes/modules/mcp/tool-providers/orders/class-order-policy.php:76, ../includes/modules/mcp/tool-providers/orders/class-order-policy.php:81
+#: ../includes/classes/class-payment-checkout-service.php:54, ../includes/classes/class-payment-checkout-service.php:135, ../includes/order/class-manual-payment-service.php:41, ../includes/repositories/refund-repository.php:132, ../includes/rest-api/Version1/class-checkout-controller.php:152, ../includes/rest-api/Version1/class-checkout-controller.php:295, ../includes/rest-api/Version2/class-order-transactions-controller.php:83, ../includes/modules/mcp/extensions/class-read-contributions.php:57, ../includes/modules/mcp/tool-providers/orders/class-order-policy.php:76, ../includes/modules/mcp/tool-providers/orders/class-order-policy.php:81
 msgid "Order not found."
 msgstr ""
 
-#: ../includes/classes/class-payment-checkout-service.php:59, ../includes/rest-api/Version1/class-checkout-controller.php:276
+#: ../includes/classes/class-payment-checkout-service.php:59, ../includes/rest-api/Version1/class-checkout-controller.php:301
 msgid "You do not have permission to pay for this order."
 msgstr ""
 
@@ -6896,59 +6896,59 @@ msgstr ""
 msgid "This username or email is already registered."
 msgstr ""
 
-#: ../includes/classes/class-pending-registration.php:193
+#: ../includes/classes/class-pending-registration.php:194
 msgid "The registration could not be saved. Please try again."
 msgstr ""
 
-#: ../includes/classes/class-pending-registration.php:253, ../includes/classes/class-pending-registration.php:525
+#: ../includes/classes/class-pending-registration.php:254, ../includes/classes/class-pending-registration.php:531
 msgid "No active verification request was found."
 msgstr ""
 
-#: ../includes/classes/class-pending-registration.php:257, ../includes/classes/class-pending-registration.php:526
+#: ../includes/classes/class-pending-registration.php:258, ../includes/classes/class-pending-registration.php:532
 msgid "Please wait five minutes before requesting another verification email."
 msgstr ""
 
-#: ../includes/classes/class-pending-registration.php:286, ../includes/classes/class-pending-registration.php:528
+#: ../includes/classes/class-pending-registration.php:287, ../includes/classes/class-pending-registration.php:534
 msgid "The verification email could not be resent. Please try again."
 msgstr ""
 
-#: ../includes/classes/class-pending-registration.php:322
+#: ../includes/classes/class-pending-registration.php:323
 msgid "This verification link is invalid."
 msgstr ""
 
-#: ../includes/classes/class-pending-registration.php:340, ../includes/classes/class-pending-registration.php:519
+#: ../includes/classes/class-pending-registration.php:341, ../includes/classes/class-pending-registration.php:525
 msgid "This verification link is invalid or has already been used."
 msgstr ""
 
-#: ../includes/classes/class-pending-registration.php:345, ../includes/classes/class-pending-registration.php:364, ../includes/classes/class-pending-registration.php:520
+#: ../includes/classes/class-pending-registration.php:346, ../includes/classes/class-pending-registration.php:365, ../includes/classes/class-pending-registration.php:526
 msgid "This verification link has already been used."
 msgstr ""
 
-#: ../includes/classes/class-pending-registration.php:351
+#: ../includes/classes/class-pending-registration.php:352
 msgid "This verification link has expired."
 msgstr ""
 
-#: ../includes/classes/class-pending-registration.php:370
+#: ../includes/classes/class-pending-registration.php:371
 msgid "That username or email is no longer available."
 msgstr ""
 
-#: ../includes/classes/class-pending-registration.php:409, ../includes/classes/class-pending-registration.php:442
+#: ../includes/classes/class-pending-registration.php:410, ../includes/classes/class-pending-registration.php:443
 msgid "The account could not be created. Please try again."
 msgstr ""
 
-#: ../includes/classes/class-pending-registration.php:521
+#: ../includes/classes/class-pending-registration.php:527
 msgid "This verification link has expired. Please register again."
 msgstr ""
 
-#: ../includes/classes/class-pending-registration.php:522
+#: ../includes/classes/class-pending-registration.php:528
 msgid "That username or email is no longer available. Please register again."
 msgstr ""
 
-#: ../includes/classes/class-pending-registration.php:523
+#: ../includes/classes/class-pending-registration.php:529
 msgid "The account could not be created. Please register again."
 msgstr ""
 
-#: ../includes/classes/class-pending-registration.php:524
+#: ../includes/classes/class-pending-registration.php:530
 msgid "Your account was verified, but the password form could not be opened. Please use password recovery."
 msgstr ""
 
@@ -9644,133 +9644,133 @@ msgstr ""
 msgid "<p class=\"directorist__notice_new\"><span style=\"font-size: 16px;\">📣 Directorist Theme Compatibility Notice!</span><br/> Congratulations and welcome to Directorist v8.0 with some cool <a href=\"%s\" target=\"_blank\">new features</a>.Please update <a target=\"_blank\" href=\"%s\">%s theme</a> </p>"
 msgstr ""
 
-#: ../includes/classes/class-user.php:318, ../includes/classes/class-user.php:311
+#: ../includes/classes/class-user.php:329, ../includes/classes/class-user.php:322
 msgid "Registration completed. Please check your email for confirmation. You will be redirected..."
 msgstr ""
 
-#: ../includes/classes/class-user.php:329, ../includes/classes/class-user.php:559
+#: ../includes/classes/class-user.php:340, ../includes/classes/class-user.php:570
 msgid "Request email verification"
 msgstr ""
 
-#: ../includes/classes/class-user.php:330
+#: ../includes/classes/class-user.php:341
 msgid "Mark as email verified"
 msgstr ""
 
-#: ../includes/classes/class-user.php:331
+#: ../includes/classes/class-user.php:342
 msgid "Mark as email unverified"
 msgstr ""
 
-#: ../includes/classes/class-user.php:353, ../includes/classes/class-user.php:736
+#: ../includes/classes/class-user.php:364, ../includes/classes/class-user.php:747
 msgid "Email Verified?"
 msgstr ""
 
-#: ../includes/classes/class-user.php:356
+#: ../includes/classes/class-user.php:367
 msgid "Check this option to mark user email as verified"
 msgstr ""
 
-#: ../includes/classes/class-user.php:492
+#: ../includes/classes/class-user.php:503
 msgid "Email verification request sent to %s user."
 msgid_plural "Email verification request sent to %s users."
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../includes/classes/class-user.php:502
+#: ../includes/classes/class-user.php:513
 msgid "%s user marked as email verified."
 msgid_plural "%s users marked as email verified."
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../includes/classes/class-user.php:512
+#: ../includes/classes/class-user.php:523
 msgid "%s user marked as email unverified."
 msgid_plural "%s users marked as email unverified."
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../includes/classes/class-user.php:621
+#: ../includes/classes/class-user.php:632
 msgid "Your account is not yet verified. Please check your email to verify your account. If you did not receive the verification email, please click on the %s"
 msgstr ""
 
-#: ../includes/classes/class-user.php:622
+#: ../includes/classes/class-user.php:633
 msgid "Resend confirmation email"
 msgstr ""
 
-#: ../includes/classes/class-user.php:709, ../includes/payments/functions.php:47, ../includes/enums/payment/status.php:32, ../includes/modules/multi-directory-setup/class-builder-data.php:2288, ../includes/modules/multi-directory-setup/class-builder-data.php:2304, ../templates/dashboard/tab-my-listings.php:28
+#: ../includes/classes/class-user.php:720, ../includes/payments/functions.php:47, ../includes/enums/payment/status.php:32, ../includes/modules/multi-directory-setup/class-builder-data.php:2288, ../includes/modules/multi-directory-setup/class-builder-data.php:2304, ../templates/dashboard/tab-my-listings.php:28
 msgid "Pending"
 msgstr ""
 
-#: ../includes/classes/class-user.php:710
+#: ../includes/classes/class-user.php:721
 msgid "Approve"
 msgstr ""
 
-#: ../includes/classes/class-user.php:711
+#: ../includes/classes/class-user.php:722
 msgid "Deny"
 msgstr ""
 
-#: ../includes/classes/class-user.php:738
+#: ../includes/classes/class-user.php:749
 msgid "User Type"
 msgstr ""
 
-#: ../includes/classes/class-user.php:882
+#: ../includes/classes/class-user.php:893
 msgid "Required form field is missing. Please fill all required fields."
 msgstr ""
 
-#: ../includes/classes/class-user.php:886
+#: ../includes/classes/class-user.php:897
 msgid "Username too short. At least 4 characters is required"
 msgstr ""
 
-#: ../includes/classes/class-user.php:894
+#: ../includes/classes/class-user.php:905
 msgid "Sorry, that username already exists!"
 msgstr ""
 
-#: ../includes/classes/class-user.php:897
+#: ../includes/classes/class-user.php:908
 msgid "Sorry, space is not allowed in username!"
 msgstr ""
 
-#: ../includes/classes/class-user.php:900
+#: ../includes/classes/class-user.php:911
 msgid "Sorry, the username you entered is not valid"
 msgstr ""
 
-#: ../includes/classes/class-user.php:904
+#: ../includes/classes/class-user.php:915
 msgid "Password length must be greater than 5"
 msgstr ""
 
-#: ../includes/classes/class-user.php:908
+#: ../includes/classes/class-user.php:919
 msgid "Privacy field is required"
 msgstr ""
 
-#: ../includes/classes/class-user.php:911, ../includes/classes/class-user.php:915
+#: ../includes/classes/class-user.php:922, ../includes/classes/class-user.php:926
 msgid "Terms and Condition field is required"
 msgstr ""
 
-#: ../includes/classes/class-user.php:919
+#: ../includes/classes/class-user.php:930
 msgid "Email is not valid"
 msgstr ""
 
-#: ../includes/classes/class-user.php:922
+#: ../includes/classes/class-user.php:933
 msgid "Email Already in use"
 msgstr ""
 
-#: ../includes/classes/class-user.php:926
+#: ../includes/classes/class-user.php:937
 msgid "First Name must be letters or combination of letters and number"
 msgstr ""
 
-#: ../includes/classes/class-user.php:931
+#: ../includes/classes/class-user.php:942
 msgid "Last Name must be letters or combination of letters and number"
 msgstr ""
 
-#: ../includes/classes/class-user.php:937
+#: ../includes/classes/class-user.php:948
 msgid "Website is not a valid URL"
 msgstr ""
 
-#: ../includes/classes/class-user.php:1272
+#: ../includes/classes/class-user.php:1284
 msgid "Password should be matched and more than five character"
 msgstr ""
 
-#: ../includes/classes/class-user.php:1291
+#: ../includes/classes/class-user.php:1303
 msgid "Oops! Something wrong."
 msgstr ""
 
-#: ../includes/classes/class-user.php:1287
+#: ../includes/classes/class-user.php:1299
 msgid "Congratulations! Your profile updated successfully"
 msgstr ""
 
@@ -10605,19 +10605,19 @@ msgstr ""
 msgid "Only bank-transfer transactions can be deleted."
 msgstr ""
 
-#: ../includes/order/class-migration-state.php:40, ../includes/order/class-migration-state.php:47, ../includes/order/class-mutation.php:155
+#: ../includes/order/class-migration-state.php:40, ../includes/order/class-migration-state.php:47, ../includes/order/class-mutation.php:164
 msgid "The order activity migration checkpoint could not be saved."
 msgstr ""
 
-#: ../includes/order/class-mutation.php:116
+#: ../includes/order/class-mutation.php:125
 msgid "The order database upgrade is required."
 msgstr ""
 
-#: ../includes/order/class-mutation.php:162
+#: ../includes/order/class-mutation.php:171
 msgid "The order update could not be saved."
 msgstr ""
 
-#: ../includes/order/class-mutation.php:191
+#: ../includes/order/class-mutation.php:200
 msgid "Order activities require the order database upgrade and InnoDB storage."
 msgstr ""
 
@@ -13002,43 +13002,43 @@ msgstr ""
 msgid "The order id to be retried."
 msgstr ""
 
-#: ../includes/rest-api/Version1/class-checkout-controller.php:116
+#: ../includes/rest-api/Version1/class-checkout-controller.php:130
 msgid "This payment method is unavailable for the configured currency or exchange rate. Select another method or contact the site administrator."
 msgstr ""
 
-#: ../includes/rest-api/Version1/class-checkout-controller.php:120
+#: ../includes/rest-api/Version1/class-checkout-controller.php:134
 msgid "The checkout amount needs to be reviewed. Reload checkout and confirm the amount before paying."
 msgstr ""
 
-#: ../includes/rest-api/Version1/class-checkout-controller.php:147
+#: ../includes/rest-api/Version1/class-checkout-controller.php:161
 msgid "The coupon could not be included in the checkout amount. Review the discount before paying."
 msgstr ""
 
-#: ../includes/rest-api/Version1/class-checkout-controller.php:161
+#: ../includes/rest-api/Version1/class-checkout-controller.php:175
 msgid "Payment gateway is required."
 msgstr ""
 
-#: ../includes/rest-api/Version1/class-checkout-controller.php:167, ../includes/rest-api/Version1/class-checkout-controller.php:173, ../includes/rest-api/Version1/class-checkout-controller.php:176, ../includes/rest-api/Version1/class-checkout-controller.php:300, ../includes/rest-api/Version1/class-checkout-controller.php:306
+#: ../includes/rest-api/Version1/class-checkout-controller.php:181, ../includes/rest-api/Version1/class-checkout-controller.php:187, ../includes/rest-api/Version1/class-checkout-controller.php:190, ../includes/rest-api/Version1/class-checkout-controller.php:325, ../includes/rest-api/Version1/class-checkout-controller.php:331
 msgid "Invalid payment gateway."
 msgstr ""
 
-#: ../includes/rest-api/Version1/class-checkout-controller.php:195
+#: ../includes/rest-api/Version1/class-checkout-controller.php:209
 msgid "The order has changed. Reload checkout to review it."
 msgstr ""
 
-#: ../includes/rest-api/Version1/class-checkout-controller.php:186
+#: ../includes/rest-api/Version1/class-checkout-controller.php:200
 msgid "The order could not be saved."
 msgstr ""
 
-#: ../includes/rest-api/Version1/class-checkout-controller.php:191
+#: ../includes/rest-api/Version1/class-checkout-controller.php:205
 msgid "The saved order could not be loaded."
 msgstr ""
 
-#: ../includes/rest-api/Version1/class-checkout-controller.php:253
+#: ../includes/rest-api/Version1/class-checkout-controller.php:278
 msgid "This order no longer needs payment."
 msgstr ""
 
-#: ../includes/rest-api/Version1/class-checkout-controller.php:286
+#: ../includes/rest-api/Version1/class-checkout-controller.php:311
 msgid "Order is not pending or failed."
 msgstr ""
 
@@ -16381,16 +16381,16 @@ msgstr ""
 msgid "Submit Your Review"
 msgstr ""
 
-#: ../templates/account/login-registration-form.php:28
+#: ../templates/account/login-registration-form.php:34
 msgid "Listing submitted. Check your email to verify your address and set a password, then sign in to continue."
 msgstr ""
 
-#: ../templates/account/login-registration-form.php:34
+#: ../templates/account/login-registration-form.php:40
 msgid "Registration completed. Please check your email for confirmation. Or login here."
 msgstr ""
 
 #. translators: %1$s: site name, %1$s: user name, %3$s: password reset link
-#: ../templates/account/login-registration-form.php:239
+#: ../templates/account/login-registration-form.php:251
 msgid ""
 "Someone has requested a password reset for the following account:\n"
 "                                    <strong>Site name:</strong> %1$s\n"
@@ -16399,15 +16399,15 @@ msgid ""
 "                                    If this was a mistake, just ignore this email and nothing will happen."
 msgstr ""
 
-#: ../templates/account/login-registration-form.php:121
+#: ../templates/account/login-registration-form.php:128
 msgid "Email verified and password set. Please <a href=\"%s\">sign in to continue</a>."
 msgstr ""
 
-#: ../templates/account/login-registration-form.php:320
+#: ../templates/account/login-registration-form.php:332
 msgid "Registration completed. Please check your email for confirmation."
 msgstr ""
 
-#: ../templates/account/login-registration-form.php:312
+#: ../templates/account/login-registration-form.php:324
 msgid "Go to your inbox or spam/junk and get your password."
 msgstr ""
 
@@ -16879,6 +16879,10 @@ msgstr ""
 
 #: ../templates/listing-form/custom-fields/select.php:16
 msgid "Select..."
+msgstr ""
+
+#: ../templates/listing-form/fields/address.php:30
+msgid "Your current location is unavailable. Please enter the address manually."
 msgstr ""
 
 #: ../templates/listing-form/fields/image_upload.php:63

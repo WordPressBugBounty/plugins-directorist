@@ -8,7 +8,7 @@
 if ( ! defined( 'ABSPATH' ) ) exit;
 
 $conditional_logic_attr = $searchform->get_conditional_logic_attributes( $data );
-$selected_values        = directorist_get_selected_choice_values( $data['options']['options'] ?? [], $value, 'submitted' );
+$selected_values        = directorist_get_selected_choice_values( $data['options']['options'] ?? [], $value, 'search' );
 ?>
 
 <div class="directorist-search-field directorist-form-group"<?php echo $conditional_logic_attr; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Already escaped in get_conditional_logic_attributes() ?>>

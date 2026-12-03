@@ -1679,9 +1679,9 @@ function directorist_get_choice_storage_value( string $value ): string {
 }
 
 /**
- * Match configured, submitted or persisted identities in that context's order.
+ * Return the representations used to identify each configured choice.
  */
-function directorist_get_selected_choice_values( $options, $value, string $source = 'stored' ): array {
+function directorist_get_choice_representations( $options ): array {
     $choices = [];
     foreach ( (array) $options as $option ) {
         if ( ! is_array( $option ) || ! isset( $option['option_value'] ) || ! is_scalar( $option['option_value'] ) ) {
@@ -1698,11 +1698,86 @@ function directorist_get_selected_choice_values( $options, $value, string $sourc
         ];
     }
 
+    return $choices;
+}
+
+/**
+ * Fold configured and submitted values using the same database expression as search.
+ *
+ * Cache per request so repeated fields and stored values only normalize once.
+ */
+function directorist_get_folded_choice_values( array $values ): array {
+    global $wpdb;
+    static $cache = [];
+
+    $values  = array_unique( array_map( 'strval', $values ) );
+    $missing = array_diff_key( array_fill_keys( $values, true ), $cache );
+
+    foreach ( array_chunk( array_keys( $missing ), 200 ) as $chunk ) {
+        $columns = [];
+        foreach ( array_keys( $chunk ) as $index ) {
+            $columns[] = 'LOWER(CAST(%s AS CHAR)) AS choice_' . $index;
+        }
+
+        // Normalize only the option strings, without reading the postmeta table.
+        $sql = 'SELECT ' . implode( ', ', $columns );
+        $row = $wpdb->get_row( $wpdb->prepare( $sql, $chunk ), ARRAY_N ); // phpcs:ignore WordPress.DB.PreparedSQL.NotPrepared
+        if ( ! is_array( $row ) || count( $chunk ) !== count( $row ) || in_array( null, $row, true ) ) {
+            return [];
+        }
+
+        $cache += array_combine( $chunk, $row );
+    }
+
+    $folded = [];
+    foreach ( $values as $value ) {
+        $folded[ $value ] = $cache[ $value ];
+    }
+
+    return $folded;
+}
+
+/**
+ * Index folded representations by the distinct browser values they could represent.
+ */
+function directorist_get_choice_case_index( array $choices, array $values = [] ): array {
+    foreach ( $choices as $choice ) {
+        foreach ( $choice as $variant ) {
+            $values[] = $variant;
+        }
+    }
+
+    $folded_values = directorist_get_folded_choice_values( $values );
+    $index = [];
+
+    foreach ( $choices as $choice ) {
+        foreach ( array_unique( $choice ) as $variant ) {
+            $folded = $folded_values[ $variant ] ?? null;
+            if ( null !== $folded && '' !== $folded ) {
+                $index[ $folded ][ $choice['browser'] ] = $choice['browser'];
+            }
+        }
+    }
+
+    return $index;
+}
+
+/**
+ * Match configured, submitted or persisted identities in that context's order.
+ */
+function directorist_get_selected_choice_values( $options, $value, string $source = 'stored' ): array {
+    $choices = directorist_get_choice_representations( $options );
+    if ( ! $choices ) {
+        return [];
+    }
+
     $priorities = [
         'stored'     => [ 'stored', 'configured', 'browser', 'legacy' ],
         'submitted'  => [ 'browser', 'configured', 'stored' ],
+        'search'     => [ 'browser', 'configured', 'stored' ],
         'configured' => [ 'configured', 'browser', 'stored' ],
     ];
+    $allow_case_fallback = ! is_array( $value ) && in_array( $source, [ 'stored', 'search' ], true );
     $selected = [];
     foreach ( (array) $value as $item ) {
         if ( ! is_scalar( $item ) ) {
@@ -1721,7 +1796,17 @@ function directorist_get_selected_choice_values( $options, $value, string $sourc
                 if ( 1 === count( array_unique( $matches ) ) ) {
                     $selected[] = $matches[0];
                 }
-                break;
+                continue 2;
+            }
+        }
+
+        if ( $allow_case_fallback && '' !== (string) $item ) {
+            $item    = (string) $item;
+            $index   = directorist_get_choice_case_index( $choices, [ $item ] );
+            $folded  = directorist_get_folded_choice_values( [ $item ] )[ $item ] ?? null;
+            $matches = null === $folded ? [] : ( $index[ $folded ] ?? [] );
+            if ( 1 === count( $matches ) ) {
+                $selected[] = reset( $matches );
             }
         }
     }
@@ -1751,7 +1836,7 @@ function directorist_get_choice_fields( array $fields ): array {
  * Return representations of a search choice that still identify it when read.
  */
 function directorist_get_choice_search_values( array $options, $value ): array {
-    $selected = directorist_get_selected_choice_values( $options, $value, 'submitted' );
+    $selected = directorist_get_selected_choice_values( $options, $value, is_array( $value ) ? 'submitted' : 'search' );
     $matches  = [];
     foreach ( $options as $option ) {
         if ( ! isset( $option['option_value'] ) || ! is_scalar( $option['option_value'] ) ) {
@@ -1771,6 +1856,22 @@ function directorist_get_choice_search_values( array $options, $value ): array {
         }
     }
     return array_values( array_unique( $matches ) );
+}
+
+/**
+ * Return folded search values that belong to exactly one configured choice.
+ */
+function directorist_get_legacy_choice_search_values( array $options, array $values ): array {
+    $index = directorist_get_choice_case_index( directorist_get_choice_representations( $options ), $values );
+    $legacy_values = [];
+
+    foreach ( directorist_get_folded_choice_values( $values ) as $folded ) {
+        if ( 1 === count( $index[ $folded ] ?? [] ) ) {
+            $legacy_values[] = $folded;
+        }
+    }
+
+    return array_values( array_unique( $legacy_values ) );
 }
 
 /*

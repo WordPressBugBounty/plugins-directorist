@@ -86,7 +86,7 @@
                     continue;
                 }
 
-                const container = editor || field.closest('label') || field;
+                const container = editor || field.closest('label, .directorist-form-address-field__control') || field;
                 if (!container.getClientRects().length) {
                     continue;
                 }

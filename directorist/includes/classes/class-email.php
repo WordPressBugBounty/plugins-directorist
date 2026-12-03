@@ -675,7 +675,7 @@ This email is sent automatically for information purpose only. Please do not res
         }
 
         /**
-         * Send order-created notifications after Pricing Plans payment initiation.
+         * Send order-created notifications after Pricing Plans or Featured payment initiation.
          *
          * The new checkout stores orders in a table, so its order creation does not
          * fire the legacy atbdp_order_created action.
@@ -685,7 +685,10 @@ This email is sent automatically for information purpose only. Please do not res
          * @param \WP_REST_Request         $request       Checkout request.
          */
         public function notify_plan_order_created( $dto, $checkout_type, $request ) {
-            if ( 'plan' !== $checkout_type || 'pricing_plan' !== $dto->get_ref_type() ) {
+            $is_plan_order     = 'plan' === $checkout_type && 'pricing_plan' === $dto->get_ref_type();
+            $is_featured_order = 'featured_listing' === $checkout_type && 'featured_listing' === $dto->get_ref_type();
+
+            if ( ! $is_plan_order && ! $is_featured_order ) {
                 return;
             }
 

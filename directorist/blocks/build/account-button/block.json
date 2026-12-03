@@ -80,6 +80,14 @@
       ],
       "default": "avatar"
     },
+    "transparentLoggedInBackground": {
+      "type": "boolean",
+      "default": false
+    },
+    "loggedInTextColor": {
+      "type": "string",
+      "default": ""
+    },
     "avatarSource": {
       "type": "string",
       "enum": [

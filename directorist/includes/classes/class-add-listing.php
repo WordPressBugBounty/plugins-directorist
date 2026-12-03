@@ -478,7 +478,7 @@ if ( ! class_exists( 'ATBDP_Add_Listing' ) ) :
                         do_action( 'atbdp_before_processing_listing_frontend', $listing_id );
                     }
 
-                    if ( 'publish' === $listing_create_status ) {
+                    if ( 'publish' === get_post_status( $listing_id ) ) {
                         do_action( 'atbdp_listing_published', $listing_id );// for sending email notification
                     }
                 }

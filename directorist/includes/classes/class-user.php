@@ -107,6 +107,7 @@ if ( ! class_exists( 'ATBDP_User' ) ) :
             $privacy_policy = ! empty( $_POST['privacy_policy'] ) ? directorist_clean( wp_unslash( $_POST['privacy_policy'] ) ) : '';
             $t_c_check      = ! empty( $_POST['t_c_check'] ) ? directorist_clean( wp_unslash( $_POST['t_c_check'] ) ) : '';
             $previous_page  = ! empty( $_POST['previous_page'] ) ? directorist_clean( wp_unslash( $_POST['previous_page'] ) ) : '';
+            $return_url     = ATBDP_Permalink::get_authentication_return_url( isset( $_POST['redirect_to'] ) && is_string( $_POST['redirect_to'] ) ? esc_url_raw( wp_unslash( $_POST['redirect_to'] ) ) : '' );
 
             $generated_password = empty( $display_password ) || empty( $password );
 
@@ -224,6 +225,7 @@ if ( ! class_exists( 'ATBDP_User' ) ) :
                         'privacy_policy'       => $privacy_policy,
                         'terms_and_conditions' => $t_c_check,
                         'previous_page'        => $previous_page,
+                        'redirect_to'          => $return_url,
                         'selected_plan'        => ATBDP_Permalink::get_selected_plan_query_args( isset( $params['selected_plan'] ) ? $params['selected_plan'] : [] ),
                         'generated_password'   => $generated_password,
                     ]
@@ -303,6 +305,15 @@ if ( ! class_exists( 'ATBDP_User' ) ) :
             if ( ! empty( $auto_login ) ) {
                 wp_set_current_user( $user_id, $email );
                 wp_set_auth_cookie( $user_id );
+            }
+
+            if ( $return_url ) {
+                $redirection_link = $auto_login ? $return_url : ATBDP_Permalink::get_signin_signup_page_link(
+                    [
+                        'registration_status' => true,
+                        'redirect_to'         => rawurlencode( $return_url ),
+                    ]
+                );
             }
 
             if ( ! empty( $redirection_link ) ) {
@@ -1099,6 +1110,7 @@ if ( ! class_exists( 'ATBDP_User' ) ) :
                         'privacy_policy'       => $privacy_policy,
                         'terms_and_conditions' => $t_c_check,
                         'previous_page'        => $previous_page,
+                        'redirect_to'          => ATBDP_Permalink::get_authentication_return_url( isset( $_POST['redirect_to'] ) && is_string( $_POST['redirect_to'] ) ? esc_url_raw( wp_unslash( $_POST['redirect_to'] ) ) : '' ),
                         'generated_password'   => $generated_password,
                     ]
                 );

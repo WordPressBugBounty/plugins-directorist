@@ -21,6 +21,7 @@ import {
 import {
 	AlignmentControl,
 	BlockControls,
+	ColorPalette,
 	InspectorControls,
 	MediaUpload,
 	MediaUploadCheck,
@@ -62,6 +63,8 @@ export default function Edit( { attributes, setAttributes, className } ) {
 		iconGap,
 		accessibleLabel,
 		loggedInDisplay,
+		transparentLoggedInBackground,
+		loggedInTextColor,
 		avatarSource,
 		avatarId,
 		avatarUrl,
@@ -88,12 +91,13 @@ export default function Edit( { attributes, setAttributes, className } ) {
 	const hasLegacyText = 0 < String( text || '' ).trim().length;
 	const triggerDisplay = styleDisplay || ( hasLegacyText ? 'text' : 'icon' );
 	const authorDisplay = loggedInDisplay || 'avatar';
+	const showAuthorName = authorDisplay.endsWith( '_and_name' );
 	const isLoggedInPreview = 'logged_in' === previewMode;
 	const showIcon = isLoggedInPreview
 		? ! authorDisplay.startsWith( 'avatar' )
 		: 'text' !== triggerDisplay;
 	const showText = isLoggedInPreview
-		? authorDisplay.endsWith( '_and_name' )
+		? showAuthorName
 		: 'icon' !== triggerDisplay;
 	const loggedOutIcon = (
 		<ModalIconPreview
@@ -173,6 +177,8 @@ export default function Edit( { attributes, setAttributes, className } ) {
 							'directorist-modal-trigger--reverse':
 								! isLoggedInPreview && 'after' === iconPosition,
 							'directorist-modal-trigger--icon-only': iconOnly,
+							'directorist-account-block__trigger--transparent':
+								isLoggedInPreview && transparentLoggedInBackground,
 						},
 						__experimentalGetElementClassName( 'button' )
 					) }
@@ -188,7 +194,12 @@ export default function Edit( { attributes, setAttributes, className } ) {
 				>
 					{ icon }
 					{ showText && isLoggedInPreview && (
-						<span>{ __( 'Author', 'directorist' ) }</span>
+						<span
+							className="directorist-account-block__display-name"
+							style={ { color: loggedInTextColor || undefined } }
+						>
+							{ __( 'Author', 'directorist' ) }
+						</span>
 					) }
 					{ showText && ! isLoggedInPreview && (
 						<RichText
@@ -354,11 +365,43 @@ export default function Edit( { attributes, setAttributes, className } ) {
 						}
 						__nextHasNoMarginBottom
 					/>
+					{ showAuthorName && (
+						<div
+							role="group"
+							aria-label={ __(
+								'Display name text color',
+								'directorist'
+							) }
+						>
+							<p className="components-base-control__label">
+								{ __( 'Display name text color', 'directorist' ) }
+							</p>
+							<ColorPalette
+								value={ loggedInTextColor }
+								onChange={ ( value ) =>
+									setAttributes( {
+										loggedInTextColor: value || '',
+									} )
+								}
+								clearable
+							/>
+						</div>
+					) }
 					<ToggleControl
 						checked={ showDashboardMenu }
 						label={ __( 'Enable dashboard menu', 'directorist' ) }
 						onChange={ ( value ) =>
 							setAttributes( { showDashboardMenu: value } )
+						}
+					/>
+					<ToggleControl
+						checked={ transparentLoggedInBackground }
+						label={ __(
+							'Hide background when signed in',
+							'directorist'
+						) }
+						onChange={ ( value ) =>
+							setAttributes( { transparentLoggedInBackground: value } )
 						}
 					/>
 					<Button
@@ -367,6 +410,8 @@ export default function Edit( { attributes, setAttributes, className } ) {
 							setAttributes( {
 								showDashboardMenu: true,
 								loggedInDisplay: 'avatar',
+								transparentLoggedInBackground: false,
+								loggedInTextColor: '',
 								avatarSource: 'user',
 								avatarId: 0,
 								avatarUrl: '',

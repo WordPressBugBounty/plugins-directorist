@@ -65,27 +65,36 @@ class Mutation {
     }
 
     public static function after_commit( int $activity_id, callable $callback ) {
-        self::$pending[ $activity_id ] = $callback;
-    }
+        self::defer_until_commit(
+            'order_activity:' . $activity_id,
+            static function () use ( $activity_id, $callback ) {
+                global $wpdb;
 
-    public static function dispatch_committed() {
-        global $wpdb;
-        if ( self::in_transaction() || ! self::$committed ) {
-            return;
-        }
-
-        $callbacks = self::$committed;
-        self::$committed = [];
-        foreach ( $callbacks as $activity_id => $callback ) {
-            try {
-                // A savepoint rollback or lost connection can remove the activity
-                // even if the final COMMIT itself succeeded.
+                // A savepoint rollback or lost connection can remove the activity.
                 $exists = self::check_result( $wpdb->get_var( $wpdb->prepare(
                     "SELECT id FROM {$wpdb->prefix}directorist_order_activities WHERE id = %d", $activity_id
                 ) ) );
                 if ( (int) $exists === $activity_id ) {
                     $callback();
                 }
+            }
+        );
+    }
+
+    public static function defer_until_commit( string $key, callable $callback ) {
+        self::$pending[ $key ] = $callback;
+    }
+
+    public static function dispatch_committed() {
+        if ( self::in_transaction() || ! self::$committed ) {
+            return;
+        }
+
+        $callbacks = self::$committed;
+        self::$committed = [];
+        foreach ( $callbacks as $callback ) {
+            try {
+                $callback();
             } catch ( \Throwable $error ) {
                 // A notification failure must not make a committed write look like it rolled back.
                 error_log( 'Directorist could not dispatch a committed order notification.' );
