@@ -3977,6 +3977,30 @@ Best regards,
                     ", 'directorist'
                         ),
                     ],
+                    'email_sub_listing_review' => [
+                        'type'        => 'text',
+                        'label'       => __( 'Email Subject', 'directorist' ),
+                        'description' => __( 'Subject of the review notification sent to the listing owner.', 'directorist' ),
+                        'value'       => \Directorist\Review\Email::get_default_subject(),
+                    ],
+                    'email_tmpl_listing_review' => [
+                        'type'        => 'textarea',
+                        'label'       => __( 'Email Body', 'directorist' ),
+                        'description' => __( 'Review notification sent to the listing owner. HTML is allowed. Only public reviewer details are available.', 'directorist' ),
+                        'value'       => \Directorist\Review\Email::get_default_body(),
+                    ],
+                    'email_sub_listing_review_admin' => [
+                        'type'        => 'text',
+                        'label'       => __( 'Admin Email Subject', 'directorist' ),
+                        'description' => __( 'Subject of the review notification sent to administrators.', 'directorist' ),
+                        'value'       => \Directorist\Review\Email::get_default_subject( true ),
+                    ],
+                    'email_tmpl_listing_review_admin' => [
+                        'type'        => 'textarea',
+                        'label'       => __( 'Admin Email Body', 'directorist' ),
+                        'description' => __( 'Review notification sent to administrators. HTML is allowed. ==REVIEWER_EMAIL== is available only in this admin template.', 'directorist' ),
+                        'value'       => \Directorist\Review\Email::get_default_body( true ),
+                    ],
                     'email_sub_registration_confirmation'    => [
                         'type'           => 'text',
                         'label'          => __( 'Email Subject', 'directorist' ),
@@ -4762,6 +4786,14 @@ Best regards,
                                                 'fields'      => [
                                                     'email_sub_listing_contact_email', 'email_tmpl_listing_contact_email'
                                                 ],
+                                            ],
+                                            'listing_review' => [
+                                                'title'  => __( 'Listing Owner Review Email', 'directorist' ),
+                                                'fields' => [ 'email_sub_listing_review', 'email_tmpl_listing_review' ],
+                                            ],
+                                            'listing_review_admin' => [
+                                                'title'  => __( 'Admin Review Email', 'directorist' ),
+                                                'fields' => [ 'email_sub_listing_review_admin', 'email_tmpl_listing_review_admin' ],
                                             ],
                                             'registration_confirmation' => [
                                                 'title'       => __( 'Registration Confirmation', 'directorist' ),

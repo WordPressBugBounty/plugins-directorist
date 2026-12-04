@@ -385,6 +385,9 @@ if ( ! class_exists( 'ATBDP_Extensions' ) ) {
                     'm-pesa-payment-gateway'               => 'directorist-mpesa-payment-gateway',
                     'directorist-mpesa'                    => 'directorist-mpesa-payment-gateway',
 
+                    'directorist-razorpay'                 => 'razorpay-payment-gateway',
+                    'razorpay-payment-gateway'             => 'directorist-razorpay',
+
                     'directorist-paystack'                 => 'paystack-payment-gateway',
                     'paystack-payment-gateway'             => 'directorist-paystack',
 
@@ -566,6 +569,16 @@ if ( ! class_exists( 'ATBDP_Extensions' ) ) {
                     'thumbnail'   => ATBDP_URL . 'assets/images/extensions/Directorist-Events.jpg',
                     'active'      => true,
                     'item_id'     => 372945,
+                    'badges'      => [ self::get_product_badge( 'new', __( 'New', 'directorist' ) ) ],
+                ],
+                'directorist-razorpay' => [
+                    'name'        => 'Razorpay Payment Gateway',
+                    'base'        => 'directorist-razorpay/directorist-razorpay.php',
+                    'description' => __( 'Accept UPI, card, netbanking, and wallet payments through Razorpay in Directorist checkout.', 'directorist' ),
+                    'link'        => 'https://directorist.com/product/razorpay-payment-gateway/',
+                    'thumbnail'   => ATBDP_URL . 'assets/images/extensions/Razorpay-Payment-Gateway.jpg',
+                    'active'      => true,
+                    'item_id'     => 372891,
                     'badges'      => [ self::get_product_badge( 'new', __( 'New', 'directorist' ) ) ],
                 ],
                 'directorist-paystack' => [

@@ -6,7 +6,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-02 05:53+0000\n"
+"POT-Creation-Date: 2026-12-03 08:27+0000\n"
 "X-Poedit-Basepath: ..\n"
 "X-Poedit-KeywordsList: __;_e;_ex:1,2c;_n:1,2;_n_noop:1,2;_nx:1,2,4c;_nx_noop:1,2,3c;_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c\n"
 "X-Poedit-SearchPath-0: .\n"
@@ -75,7 +75,7 @@ msgstr ""
 msgid "Username or Email Address"
 msgstr ""
 
-#: ../blocks/templates/login.php:14, ../blocks/templates/login.php:126, ../blocks/templates/registration.php:17, ../blocks/templates/signin-signup.php:12, ../includes/asset-loader/settings-i18n.php:418, ../includes/classes/class-settings-panel.php:3127, ../includes/classes/class-settings-panel.php:3370, ../includes/classes/class-settings-panel.php:4448, ../includes/classes/class-settings-panel.php:4548, ../includes/model/Account.php:33, ../views/admin-templates/theme-extensions/theme-extension.php:1809
+#: ../blocks/templates/login.php:14, ../blocks/templates/login.php:126, ../blocks/templates/registration.php:17, ../blocks/templates/signin-signup.php:12, ../includes/asset-loader/settings-i18n.php:418, ../includes/classes/class-settings-panel.php:3127, ../includes/classes/class-settings-panel.php:3370, ../includes/classes/class-settings-panel.php:4472, ../includes/classes/class-settings-panel.php:4572, ../includes/model/Account.php:33, ../views/admin-templates/theme-extensions/theme-extension.php:1809
 msgid "Password"
 msgstr ""
 
@@ -87,7 +87,7 @@ msgstr ""
 msgid "Log In"
 msgstr ""
 
-#: ../blocks/templates/login.php:19, ../blocks/templates/login.php:131, ../includes/asset-loader/settings-i18n.php:446, ../includes/classes/class-settings-panel.php:3428, ../includes/classes/class-settings-panel.php:4576
+#: ../blocks/templates/login.php:19, ../blocks/templates/login.php:131, ../includes/asset-loader/settings-i18n.php:446, ../includes/classes/class-settings-panel.php:3428, ../includes/classes/class-settings-panel.php:4600
 msgid "Recover Password"
 msgstr ""
 
@@ -186,7 +186,7 @@ msgstr ""
 msgid "Sorry! user not found"
 msgstr ""
 
-#: ../blocks/templates/navigation.php:54, ../includes/helper-functions.php:2697
+#: ../blocks/templates/navigation.php:54, ../includes/helper-functions.php:2798
 msgid "Add Listing"
 msgstr ""
 
@@ -202,23 +202,23 @@ msgstr ""
 msgid "Close search dialog"
 msgstr ""
 
-#: ../blocks/templates/registration.php:16, ../blocks/templates/signin-signup.php:10, ../includes/asset-loader/settings-i18n.php:627, ../includes/classes/class-settings-panel.php:3117, ../includes/classes/class-settings-panel.php:4441, ../includes/classes/class-settings-panel.php:4541, ../includes/model/Account.php:31
+#: ../blocks/templates/registration.php:16, ../blocks/templates/signin-signup.php:10, ../includes/asset-loader/settings-i18n.php:627, ../includes/classes/class-settings-panel.php:3117, ../includes/classes/class-settings-panel.php:4465, ../includes/classes/class-settings-panel.php:4565, ../includes/model/Account.php:31
 msgid "Username"
 msgstr ""
 
-#: ../blocks/templates/registration.php:20, ../includes/asset-loader/settings-i18n.php:238, ../includes/classes/class-ai-setup-wizard.php:446, ../includes/classes/class-ai-setup-wizard.php:580, ../includes/classes/class-ai-setup-wizard.php:602, ../includes/classes/class-ai-setup-wizard.php:623, ../includes/classes/class-ai-setup-wizard.php:644, ../includes/classes/class-settings-panel.php:2112, ../includes/classes/class-settings-panel.php:3149, ../includes/classes/class-settings-panel.php:4455, ../includes/classes/class-settings-panel.php:4641, ../includes/model/SingleListing.php:909, ../includes/review/class-comment-form-renderer.php:234, ../includes/modules/multi-directory-setup/class-builder-data.php:421, ../includes/modules/multi-directory-setup/class-builder-data.php:600, ../includes/modules/multi-directory-setup/class-builder-data.php:607, ../includes/modules/multi-directory-setup/class-builder-data.php:2857, ../includes/modules/multi-directory-setup/class-multi-directory-manager.php:207, ../templates/single-reviews.php:125, ../templates/widgets/contact-form.php:19
+#: ../blocks/templates/registration.php:20, ../includes/asset-loader/settings-i18n.php:238, ../includes/classes/class-ai-setup-wizard.php:446, ../includes/classes/class-ai-setup-wizard.php:580, ../includes/classes/class-ai-setup-wizard.php:602, ../includes/classes/class-ai-setup-wizard.php:623, ../includes/classes/class-ai-setup-wizard.php:644, ../includes/classes/class-settings-panel.php:2112, ../includes/classes/class-settings-panel.php:3149, ../includes/classes/class-settings-panel.php:4479, ../includes/classes/class-settings-panel.php:4665, ../includes/model/SingleListing.php:909, ../includes/review/class-comment-form-renderer.php:234, ../includes/modules/multi-directory-setup/class-builder-data.php:421, ../includes/modules/multi-directory-setup/class-builder-data.php:600, ../includes/modules/multi-directory-setup/class-builder-data.php:607, ../includes/modules/multi-directory-setup/class-builder-data.php:2857, ../includes/modules/multi-directory-setup/class-multi-directory-manager.php:207, ../templates/single-reviews.php:125, ../templates/widgets/contact-form.php:19
 msgid "Email"
 msgstr ""
 
-#: ../blocks/templates/registration.php:22, ../blocks/templates/signin-signup.php:15, ../includes/asset-loader/settings-i18n.php:648, ../includes/classes/class-ai-setup-wizard.php:447, ../includes/classes/class-ai-setup-wizard.php:603, ../includes/classes/class-ai-setup-wizard.php:645, ../includes/classes/class-settings-panel.php:2120, ../includes/classes/class-settings-panel.php:3159, ../includes/classes/class-settings-panel.php:4462, ../includes/model/Account.php:36, ../includes/review/class-comment-form-renderer.php:248, ../includes/modules/multi-directory-setup/class-builder-data.php:455, ../templates/single-reviews.php:140, ../templates/dashboard/tab-profile.php:105
+#: ../blocks/templates/registration.php:22, ../blocks/templates/signin-signup.php:15, ../includes/asset-loader/settings-i18n.php:648, ../includes/classes/class-ai-setup-wizard.php:447, ../includes/classes/class-ai-setup-wizard.php:603, ../includes/classes/class-ai-setup-wizard.php:645, ../includes/classes/class-settings-panel.php:2120, ../includes/classes/class-settings-panel.php:3159, ../includes/classes/class-settings-panel.php:4486, ../includes/model/Account.php:36, ../includes/review/class-comment-form-renderer.php:248, ../includes/modules/multi-directory-setup/class-builder-data.php:455, ../templates/single-reviews.php:140, ../templates/dashboard/tab-profile.php:105
 msgid "Website"
 msgstr ""
 
-#: ../blocks/templates/registration.php:25, ../blocks/templates/signin-signup.php:18, ../includes/asset-loader/settings-i18n.php:271, ../includes/classes/class-settings-panel.php:3186, ../includes/classes/class-settings-panel.php:4469, ../includes/model/Account.php:39, ../templates/dashboard/tab-profile.php:65
+#: ../blocks/templates/registration.php:25, ../blocks/templates/signin-signup.php:18, ../includes/asset-loader/settings-i18n.php:271, ../includes/classes/class-settings-panel.php:3186, ../includes/classes/class-settings-panel.php:4493, ../includes/model/Account.php:39, ../templates/dashboard/tab-profile.php:65
 msgid "First Name"
 msgstr ""
 
-#: ../blocks/templates/registration.php:28, ../blocks/templates/signin-signup.php:21, ../includes/asset-loader/settings-i18n.php:325, ../includes/classes/class-settings-panel.php:3213, ../includes/classes/class-settings-panel.php:4476, ../includes/model/Account.php:42, ../templates/dashboard/tab-profile.php:73
+#: ../blocks/templates/registration.php:28, ../blocks/templates/signin-signup.php:21, ../includes/asset-loader/settings-i18n.php:325, ../includes/classes/class-settings-panel.php:3213, ../includes/classes/class-settings-panel.php:4500, ../includes/model/Account.php:42, ../templates/dashboard/tab-profile.php:73
 msgid "Last Name"
 msgstr ""
 
@@ -286,7 +286,7 @@ msgstr ""
 msgid "Already have an account? Please Sign in"
 msgstr ""
 
-#: ../blocks/templates/signin-signup.php:39, ../includes/helper-functions.php:2733, ../includes/model/Account.php:60
+#: ../blocks/templates/signin-signup.php:39, ../includes/helper-functions.php:2834, ../includes/model/Account.php:60
 msgid "Sign In"
 msgstr ""
 
@@ -318,7 +318,7 @@ msgstr ""
 msgid "Directorist All Listings"
 msgstr ""
 
-#: ../directorist-base.php:683, ../includes/classes/class-extension.php:3027
+#: ../directorist-base.php:683, ../includes/classes/class-extension.php:3040
 msgid "Directorist Dashboard"
 msgstr ""
 
@@ -382,7 +382,7 @@ msgstr ""
 msgid "Directorist Sign In"
 msgstr ""
 
-#: ../directorist-base.php:736, ../includes/classes/class-settings-panel.php:4988, ../views/admin-templates/theme-extensions/theme-extension.php:1914
+#: ../directorist-base.php:736, ../includes/classes/class-settings-panel.php:5020, ../views/admin-templates/theme-extensions/theme-extension.php:1914
 msgid "Uninstall"
 msgstr ""
 
@@ -508,7 +508,7 @@ msgstr ""
 msgid "Price Range value “%s” is already used or reserved. Use a different value."
 msgstr ""
 
-#: ../includes/custom-actions.php:21, ../includes/asset-loader/settings-i18n.php:440, ../includes/classes/class-settings-panel.php:4497
+#: ../includes/custom-actions.php:21, ../includes/asset-loader/settings-i18n.php:440, ../includes/classes/class-settings-panel.php:4521
 msgid "Privacy Policy"
 msgstr ""
 
@@ -528,7 +528,7 @@ msgstr ""
 msgid "Enter your extension license keys here to receive updates for purchased extensions. Click %s to know more about licensing."
 msgstr ""
 
-#: ../includes/directorist-core-functions.php:100, ../includes/classes/class-ajax-handler.php:432, ../includes/classes/class-settings-panel.php:4431
+#: ../includes/directorist-core-functions.php:100, ../includes/classes/class-ajax-handler.php:432, ../includes/classes/class-settings-panel.php:4455
 msgid "User"
 msgstr ""
 
@@ -648,240 +648,240 @@ msgstr ""
 msgid "Grid"
 msgstr ""
 
-#: ../includes/helper-functions.php:1637, ../includes/asset-loader/settings-i18n.php:366, ../includes/classes/class-ai-setup-wizard.php:444, ../includes/classes/class-ai-setup-wizard.php:488, ../includes/classes/class-ai-setup-wizard.php:554, ../includes/classes/class-ai-setup-wizard.php:578, ../includes/classes/class-ai-setup-wizard.php:600, ../includes/classes/class-ai-setup-wizard.php:642, ../includes/classes/class-ai-setup-wizard.php:812, ../includes/classes/class-settings-panel.php:1172, ../includes/classes/class-settings-panel.php:1191, ../includes/classes/class-settings-panel.php:2415, ../includes/classes/class-settings-panel.php:4272, ../includes/classes/class-settings-panel.php:4277, ../includes/widgets/single-map.php:26, ../includes/modules/multi-directory-setup/builder-preset-fields.php:545, ../includes/modules/multi-directory-setup/builder-preset-fields.php:562
+#: ../includes/helper-functions.php:1637, ../includes/asset-loader/settings-i18n.php:366, ../includes/classes/class-ai-setup-wizard.php:444, ../includes/classes/class-ai-setup-wizard.php:488, ../includes/classes/class-ai-setup-wizard.php:554, ../includes/classes/class-ai-setup-wizard.php:578, ../includes/classes/class-ai-setup-wizard.php:600, ../includes/classes/class-ai-setup-wizard.php:642, ../includes/classes/class-ai-setup-wizard.php:812, ../includes/classes/class-settings-panel.php:1172, ../includes/classes/class-settings-panel.php:1191, ../includes/classes/class-settings-panel.php:2415, ../includes/classes/class-settings-panel.php:4296, ../includes/classes/class-settings-panel.php:4301, ../includes/widgets/single-map.php:26, ../includes/modules/multi-directory-setup/builder-preset-fields.php:545, ../includes/modules/multi-directory-setup/builder-preset-fields.php:562
 msgid "Map"
 msgstr ""
 
-#: ../includes/helper-functions.php:2459
+#: ../includes/helper-functions.php:2560
 msgid "Too many attempts. Please try again later."
 msgstr ""
 
-#: ../includes/helper-functions.php:2473
+#: ../includes/helper-functions.php:2574
 msgid "An account already exists with this email. Please log in with your password to continue."
 msgstr ""
 
-#: ../includes/helper-functions.php:2571, ../includes/classes/class-settings-panel.php:4023
+#: ../includes/helper-functions.php:2672, ../includes/classes/class-settings-panel.php:4047
 msgid "Remove Data on Uninstall?"
 msgstr ""
 
-#: ../includes/helper-functions.php:2572, ../includes/classes/class-settings-panel.php:4024
+#: ../includes/helper-functions.php:2673, ../includes/classes/class-settings-panel.php:4048
 msgid "Checked it if you would like Directorist to completely remove all of its data when the plugin is deleted."
 msgstr ""
 
-#: ../includes/helper-functions.php:2585
+#: ../includes/helper-functions.php:2686
 msgid "CSV"
 msgstr ""
 
-#: ../includes/helper-functions.php:2689
+#: ../includes/helper-functions.php:2790
 msgid "Search Home"
 msgstr ""
 
-#: ../includes/helper-functions.php:2693, ../includes/classes/class-settings-panel.php:4391, ../includes/elementor/search-result.php:14
+#: ../includes/helper-functions.php:2794, ../includes/classes/class-settings-panel.php:4415, ../includes/elementor/search-result.php:14
 msgid "Search Result"
 msgstr ""
 
-#: ../includes/helper-functions.php:2701, ../includes/classes/class-custom-post.php:695, ../includes/classes/class-settings-panel.php:4155, ../includes/elementor/all-listing.php:15, ../templates/dashboard/tab-my-listings.php:22
+#: ../includes/helper-functions.php:2802, ../includes/classes/class-custom-post.php:695, ../includes/classes/class-settings-panel.php:4179, ../includes/elementor/all-listing.php:15, ../templates/dashboard/tab-my-listings.php:22
 msgid "All Listings"
 msgstr ""
 
-#: ../includes/helper-functions.php:2709, ../includes/elementor/category.php:14
+#: ../includes/helper-functions.php:2810, ../includes/elementor/category.php:14
 msgid "Single Category"
 msgstr ""
 
-#: ../includes/helper-functions.php:2717, ../includes/elementor/location.php:14
+#: ../includes/helper-functions.php:2818, ../includes/elementor/location.php:14
 msgid "Single Location"
 msgstr ""
 
-#: ../includes/helper-functions.php:2721, ../includes/elementor/tag.php:14
+#: ../includes/helper-functions.php:2822, ../includes/elementor/tag.php:14
 msgid "Single Tag"
 msgstr ""
 
-#: ../includes/helper-functions.php:2725
+#: ../includes/helper-functions.php:2826
 msgid "Author Profile"
 msgstr ""
 
-#: ../includes/helper-functions.php:2729, ../includes/asset-loader/settings-i18n.php:208, ../includes/classes/class-extension.php:3028, ../includes/classes/class-settings-panel.php:4595, ../includes/elementor/user-dashboard.php:14, ../views/admin-templates/theme-extensions/theme-extension.php:920
+#: ../includes/helper-functions.php:2830, ../includes/asset-loader/settings-i18n.php:208, ../includes/classes/class-extension.php:3041, ../includes/classes/class-settings-panel.php:4619, ../includes/elementor/user-dashboard.php:14, ../views/admin-templates/theme-extensions/theme-extension.php:920
 msgid "Dashboard"
 msgstr ""
 
-#: ../includes/helper-functions.php:3007
+#: ../includes/helper-functions.php:3108
 msgid "File '%s' could not be opened. Check the file's permissions to make sure it's readable by your server."
 msgstr ""
 
-#: ../includes/helper-functions.php:3180
+#: ../includes/helper-functions.php:3281
 msgid "Add listing page not selected"
 msgstr ""
 
-#: ../includes/helper-functions.php:3181, ../includes/helper-functions.php:3189, ../includes/helper-functions.php:3197, ../includes/helper-functions.php:3205, ../includes/helper-functions.php:3213, ../includes/helper-functions.php:3221, ../includes/helper-functions.php:3229, ../includes/helper-functions.php:3237, ../includes/helper-functions.php:3245, ../includes/helper-functions.php:3253, ../includes/helper-functions.php:3261, ../includes/helper-functions.php:3269
+#: ../includes/helper-functions.php:3282, ../includes/helper-functions.php:3290, ../includes/helper-functions.php:3298, ../includes/helper-functions.php:3306, ../includes/helper-functions.php:3314, ../includes/helper-functions.php:3322, ../includes/helper-functions.php:3330, ../includes/helper-functions.php:3338, ../includes/helper-functions.php:3346, ../includes/helper-functions.php:3354, ../includes/helper-functions.php:3362, ../includes/helper-functions.php:3370
 msgid "Contains a collection of relevant data that will help you debug your website accurately and more efficiently."
 msgstr ""
 
-#: ../includes/helper-functions.php:3183, ../includes/helper-functions.php:3191, ../includes/helper-functions.php:3199, ../includes/helper-functions.php:3207, ../includes/helper-functions.php:3215, ../includes/helper-functions.php:3223, ../includes/helper-functions.php:3231, ../includes/helper-functions.php:3239, ../includes/helper-functions.php:3247, ../includes/helper-functions.php:3255, ../includes/helper-functions.php:3263
+#: ../includes/helper-functions.php:3284, ../includes/helper-functions.php:3292, ../includes/helper-functions.php:3300, ../includes/helper-functions.php:3308, ../includes/helper-functions.php:3316, ../includes/helper-functions.php:3324, ../includes/helper-functions.php:3332, ../includes/helper-functions.php:3340, ../includes/helper-functions.php:3348, ../includes/helper-functions.php:3356, ../includes/helper-functions.php:3364
 msgid "Select Page"
 msgstr ""
 
-#: ../includes/helper-functions.php:3188
+#: ../includes/helper-functions.php:3289
 msgid "Dashboard page not selected"
 msgstr ""
 
-#: ../includes/helper-functions.php:3196
+#: ../includes/helper-functions.php:3297
 msgid "User Profile page not selected"
 msgstr ""
 
-#: ../includes/helper-functions.php:3204
+#: ../includes/helper-functions.php:3305
 msgid "Single Category page not selected"
 msgstr ""
 
-#: ../includes/helper-functions.php:3212, ../includes/helper-functions.php:3220
+#: ../includes/helper-functions.php:3313, ../includes/helper-functions.php:3321
 msgid "Single Location page not selected"
 msgstr ""
 
-#: ../includes/helper-functions.php:3228
+#: ../includes/helper-functions.php:3329
 msgid "Sign In & Signup page not selected"
 msgstr ""
 
-#: ../includes/helper-functions.php:3236
+#: ../includes/helper-functions.php:3337
 msgid "Search Result page not selected"
 msgstr ""
 
-#: ../includes/helper-functions.php:3244
+#: ../includes/helper-functions.php:3345
 msgid "Checkout page not selected"
 msgstr ""
 
-#: ../includes/helper-functions.php:3252
+#: ../includes/helper-functions.php:3353
 msgid "Payment Receipt page not selected"
 msgstr ""
 
-#: ../includes/helper-functions.php:3260
+#: ../includes/helper-functions.php:3361
 msgid "Transaction Failure page not selected"
 msgstr ""
 
-#: ../includes/helper-functions.php:3268
+#: ../includes/helper-functions.php:3369
 msgid "Map Api Key is missing"
 msgstr ""
 
-#: ../includes/helper-functions.php:3271
+#: ../includes/helper-functions.php:3372
 msgid "Give the Api"
 msgstr ""
 
-#: ../includes/helper-functions.php:3276
+#: ../includes/helper-functions.php:3377
 msgid "SMTP not configured"
 msgstr ""
 
-#: ../includes/helper-functions.php:3277
+#: ../includes/helper-functions.php:3378
 msgid "SMTP is a TCP/IP protocol responsible for email deliveries. You must configure SMTP to send or receive emails."
 msgstr ""
 
-#: ../includes/helper-functions.php:3364
+#: ../includes/helper-functions.php:3465
 msgid "Something went wrong!"
 msgstr ""
 
-#: ../includes/helper-functions.php:3365
+#: ../includes/helper-functions.php:3466
 msgid "Registration failed. Please make sure you filled out all the necessary fields marked with <span style=\"color: red\">*</span>."
 msgstr ""
 
 #. translators: %1$s - link opening, %2$s - link closing
-#: ../includes/helper-functions.php:3368
+#: ../includes/helper-functions.php:3469
 msgid "This email is already registered. Please %1$sclick here to login%2$s."
 msgstr ""
 
-#: ../includes/helper-functions.php:3372
+#: ../includes/helper-functions.php:3473
 msgid "Username too short. At least 4 characters are required."
 msgstr ""
 
 #. translators: %1$s - link opening, %2$s - link closing
-#: ../includes/helper-functions.php:3375
+#: ../includes/helper-functions.php:3476
 msgid "This username is already registered. Please %1$sclick here to login%2$s."
 msgstr ""
 
-#: ../includes/helper-functions.php:3379
+#: ../includes/helper-functions.php:3480
 msgid "Password length must be greater than 5 characters."
 msgstr ""
 
-#: ../includes/helper-functions.php:3380
+#: ../includes/helper-functions.php:3481
 msgid "Email is not valid."
 msgstr ""
 
-#: ../includes/helper-functions.php:3381
+#: ../includes/helper-functions.php:3482
 msgid "Spaces are not allowed in usernames."
 msgstr ""
 
-#: ../includes/helper-functions.php:3382
+#: ../includes/helper-functions.php:3483
 msgid "Please make sure you selected the user type."
 msgstr ""
 
-#: ../includes/helper-functions.php:3383, ../includes/classes/class-user.php:901
+#: ../includes/helper-functions.php:3484, ../includes/classes/class-user.php:901
 msgid "Username too long. A maximum of 60 characters is allowed."
 msgstr ""
 
-#: ../includes/helper-functions.php:3384, ../includes/classes/class-pending-registration.php:156
+#: ../includes/helper-functions.php:3485, ../includes/classes/class-pending-registration.php:156
 msgid "A verification request is already pending. Please check your email or use the resend link."
 msgstr ""
 
-#: ../includes/helper-functions.php:3385, ../includes/classes/class-pending-registration.php:533, ../includes/classes/class-pending-registration.php:604
+#: ../includes/helper-functions.php:3486, ../includes/classes/class-pending-registration.php:533, ../includes/classes/class-pending-registration.php:604
 msgid "Too many registration requests. Please try again in one hour."
 msgstr ""
 
-#: ../includes/helper-functions.php:3386, ../includes/classes/class-pending-registration.php:216, ../includes/classes/class-pending-registration.php:307, ../includes/classes/class-pending-registration.php:535
+#: ../includes/helper-functions.php:3487, ../includes/classes/class-pending-registration.php:216, ../includes/classes/class-pending-registration.php:307, ../includes/classes/class-pending-registration.php:535
 msgid "The verification email could not be sent. Please try again later."
 msgstr ""
 
-#: ../includes/helper-functions.php:3387
+#: ../includes/helper-functions.php:3488
 msgid "The username you entered is not valid."
 msgstr ""
 
-#: ../includes/helper-functions.php:3743
+#: ../includes/helper-functions.php:3844
 msgid "Draft"
 msgstr ""
 
-#: ../includes/helper-functions.php:3744
+#: ../includes/helper-functions.php:3845
 msgid "In Review"
 msgstr ""
 
-#: ../includes/helper-functions.php:3745
+#: ../includes/helper-functions.php:3846
 msgid "Private"
 msgstr ""
 
-#: ../includes/helper-functions.php:3746, ../templates/dashboard/tab-my-listings.php:25
+#: ../includes/helper-functions.php:3847, ../templates/dashboard/tab-my-listings.php:25
 msgid "Published"
 msgstr ""
 
-#: ../includes/helper-functions.php:3747, ../includes/enums/payment/status.php:44, ../templates/dashboard/tab-my-listings.php:31
+#: ../includes/helper-functions.php:3848, ../includes/enums/payment/status.php:44, ../templates/dashboard/tab-my-listings.php:31
 msgid "Expired"
 msgstr ""
 
-#: ../includes/helper-functions.php:3748, ../includes/classes/class-metabox.php:217, ../templates/dashboard/tab-my-listings.php:34
+#: ../includes/helper-functions.php:3849, ../includes/classes/class-metabox.php:217, ../templates/dashboard/tab-my-listings.php:34
 msgid "Rejected"
 msgstr ""
 
-#: ../includes/helper-functions.php:4448
+#: ../includes/helper-functions.php:4549
 msgid "Pin code expired. Please regenerate new pin code."
 msgstr ""
 
-#: ../includes/helper-functions.php:4459
+#: ../includes/helper-functions.php:4560
 msgid "Invalid pin code. Please regenerate new pin code."
 msgstr ""
 
-#: ../includes/helper-functions.php:4475
+#: ../includes/helper-functions.php:4576
 msgid "Too many false attempts. Please regenerate the pin code and try again."
 msgstr ""
 
-#: ../includes/helper-functions.php:4491
+#: ../includes/helper-functions.php:4592
 msgctxt "Pin code validation attempt left"
 msgid "Invalid pin code. You have %s attempt left."
 msgid_plural "Invalid pin code. You have %s attempts left."
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../includes/helper-functions.php:4801, ../includes/classes/class-extension.php:2599
+#: ../includes/helper-functions.php:4902, ../includes/classes/class-extension.php:2612
 msgid "Invalid download link"
 msgstr ""
 
-#: ../includes/helper-functions.php:4841
+#: ../includes/helper-functions.php:4942
 msgid "Could not create temp directory"
 msgstr ""
 
-#: ../includes/helper-functions.php:4893, ../includes/classes/class-extension.php:2730
+#: ../includes/helper-functions.php:4994, ../includes/classes/class-extension.php:2743
 msgid "The plugin has been downloaded successfully"
 msgstr ""
 
@@ -1081,7 +1081,7 @@ msgstr ""
 msgid "Filter By Name"
 msgstr ""
 
-#: ../includes/asset-loader/localized_data.php:306, ../includes/asset-loader/settings-i18n.php:492, ../includes/classes/class-settings-panel.php:4359, ../includes/widgets/search-form.php:26, ../includes/widgets/search-form.php:55, ../templates/archive/mobile-search-form.php:20, ../templates/archive/mobile-search-form.php:53, ../templates/archive/mobile-search-form.php:63
+#: ../includes/asset-loader/localized_data.php:306, ../includes/asset-loader/settings-i18n.php:492, ../includes/classes/class-settings-panel.php:4383, ../includes/widgets/search-form.php:26, ../includes/widgets/search-form.php:55, ../templates/archive/mobile-search-form.php:20, ../templates/archive/mobile-search-form.php:53, ../templates/archive/mobile-search-form.php:63
 msgid "Search"
 msgstr ""
 
@@ -1141,7 +1141,7 @@ msgstr ""
 msgid "Wrong username or password."
 msgstr ""
 
-#: ../includes/asset-loader/localized_data.php:439, ../includes/classes/class-ai-setup-wizard.php:511, ../includes/classes/class-extension-activity.php:365, ../includes/classes/class-extension.php:569, ../includes/classes/class-extension.php:579, ../includes/classes/class-extension.php:588, ../includes/classes/class-extension.php:597, ../includes/classes/class-extension.php:606, ../includes/classes/class-extension.php:616, ../includes/classes/class-extension.php:625, ../includes/classes/class-extension.php:634, ../includes/classes/class-extension.php:643, ../includes/classes/class-extension.php:654, ../includes/classes/class-extension.php:693, ../includes/classes/class-extension.php:703, ../includes/classes/class-extension.php:713, ../includes/classes/class-extension.php:938, ../includes/classes/class-extension.php:978, ../includes/classes/class-extension.php:987, ../includes/classes/class-extension.php:1067, ../includes/classes/class-settings-panel.php:1683, ../includes/modules/helpgent/class-enquiry-settings.php:26, ../includes/modules/multi-directory-setup/class-builder-data.php:1548, ../includes/modules/multi-directory-setup/class-multi-directory-migration.php:1611
+#: ../includes/asset-loader/localized_data.php:439, ../includes/classes/class-ai-setup-wizard.php:511, ../includes/classes/class-extension-activity.php:365, ../includes/classes/class-extension.php:572, ../includes/classes/class-extension.php:582, ../includes/classes/class-extension.php:592, ../includes/classes/class-extension.php:601, ../includes/classes/class-extension.php:610, ../includes/classes/class-extension.php:619, ../includes/classes/class-extension.php:629, ../includes/classes/class-extension.php:638, ../includes/classes/class-extension.php:647, ../includes/classes/class-extension.php:656, ../includes/classes/class-extension.php:667, ../includes/classes/class-extension.php:706, ../includes/classes/class-extension.php:716, ../includes/classes/class-extension.php:726, ../includes/classes/class-extension.php:951, ../includes/classes/class-extension.php:991, ../includes/classes/class-extension.php:1000, ../includes/classes/class-extension.php:1080, ../includes/classes/class-settings-panel.php:1683, ../includes/modules/helpgent/class-enquiry-settings.php:26, ../includes/modules/multi-directory-setup/class-builder-data.php:1548, ../includes/modules/multi-directory-setup/class-multi-directory-migration.php:1611
 msgid "New"
 msgstr ""
 
@@ -1492,7 +1492,7 @@ msgstr ""
 msgid "A visitor messaged via their listing"
 msgstr ""
 
-#: ../includes/asset-loader/settings-i18n.php:69, ../includes/classes/class-settings-panel.php:4483
+#: ../includes/asset-loader/settings-i18n.php:69, ../includes/classes/class-settings-panel.php:4507
 msgid "About/Bio"
 msgstr ""
 
@@ -1588,11 +1588,11 @@ msgstr ""
 msgid "Admin web push notifications"
 msgstr ""
 
-#: ../includes/asset-loader/settings-i18n.php:93, ../includes/classes/class-settings-panel.php:4953
+#: ../includes/asset-loader/settings-i18n.php:93, ../includes/classes/class-settings-panel.php:4985
 msgid "Advanced"
 msgstr ""
 
-#: ../includes/asset-loader/settings-i18n.php:94, ../includes/classes/class-custom-taxonomy.php:961, ../includes/classes/class-settings-panel.php:5888, ../templates/all-authors.php:25, ../templates/archive/directory-type-nav.php:26, ../views/admin-templates/theme-extensions/theme-extension.php:1757, ../views/admin-templates/theme-extensions/theme-extension.php:1860, ../views/admin-templates/theme-extensions/theme-extension.php:1879
+#: ../includes/asset-loader/settings-i18n.php:94, ../includes/classes/class-custom-taxonomy.php:961, ../includes/classes/class-settings-panel.php:5920, ../templates/all-authors.php:25, ../templates/archive/directory-type-nav.php:26, ../views/admin-templates/theme-extensions/theme-extension.php:1757, ../views/admin-templates/theme-extensions/theme-extension.php:1860, ../views/admin-templates/theme-extensions/theme-extension.php:1879
 msgid "All"
 msgstr ""
 
@@ -1760,7 +1760,7 @@ msgstr ""
 msgid "Auto-approve submitted reviews"
 msgstr ""
 
-#: ../includes/asset-loader/settings-i18n.php:136, ../includes/classes/class-settings-panel.php:5107
+#: ../includes/asset-loader/settings-i18n.php:136, ../includes/classes/class-settings-panel.php:5139
 msgid "Average rating"
 msgstr ""
 
@@ -1780,7 +1780,7 @@ msgstr ""
 msgid "Badge type"
 msgstr ""
 
-#: ../includes/asset-loader/settings-i18n.php:141, ../includes/classes/class-settings-panel.php:4294, ../includes/modules/multi-directory-setup/class-builder-data.php:2791
+#: ../includes/asset-loader/settings-i18n.php:141, ../includes/classes/class-settings-panel.php:4318, ../includes/modules/multi-directory-setup/class-builder-data.php:2791
 msgid "Badges"
 msgstr ""
 
@@ -1848,7 +1848,7 @@ msgstr ""
 msgid "Buttons"
 msgstr ""
 
-#: ../includes/asset-loader/settings-i18n.php:158, ../includes/classes/class-settings-panel.php:4976
+#: ../includes/asset-loader/settings-i18n.php:158, ../includes/classes/class-settings-panel.php:5008
 msgid "Caching"
 msgstr ""
 
@@ -2017,7 +2017,7 @@ msgstr ""
 msgid "Creates any pages from the list above that are not currently mapped."
 msgstr ""
 
-#: ../includes/asset-loader/settings-i18n.php:202, ../includes/classes/class-settings-panel.php:679, ../includes/classes/class-settings-panel.php:4804
+#: ../includes/asset-loader/settings-i18n.php:202, ../includes/classes/class-settings-panel.php:679, ../includes/classes/class-settings-panel.php:4836
 msgid "Currency"
 msgstr ""
 
@@ -2243,11 +2243,11 @@ msgstr ""
 msgid "Extension settings are available in the settings panel"
 msgstr ""
 
-#: ../includes/asset-loader/settings-i18n.php:262, ../includes/classes/class-settings-panel.php:4904, ../views/admin-templates/theme-extensions/all-themes-extensions.php:7, ../views/admin-templates/theme-extensions/theme-extension.php:1861
+#: ../includes/asset-loader/settings-i18n.php:262, ../includes/classes/class-settings-panel.php:4936, ../views/admin-templates/theme-extensions/all-themes-extensions.php:7, ../views/admin-templates/theme-extensions/theme-extension.php:1861
 msgid "Extensions"
 msgstr ""
 
-#: ../includes/asset-loader/settings-i18n.php:263, ../includes/classes/class-settings-panel.php:4909
+#: ../includes/asset-loader/settings-i18n.php:263, ../includes/classes/class-settings-panel.php:4941
 msgid "Extensions General"
 msgstr ""
 
@@ -2275,7 +2275,7 @@ msgstr ""
 msgid "Field"
 msgstr ""
 
-#: ../includes/asset-loader/settings-i18n.php:270, ../includes/classes/class-settings-panel.php:1009, ../includes/classes/class-settings-panel.php:1020, ../includes/classes/class-settings-panel.php:2321, ../includes/classes/class-settings-panel.php:2332, ../includes/classes/class-settings-panel.php:4375, ../includes/model/Listings.php:303, ../includes/model/Listings.php:348, ../includes/model/Listings.php:349
+#: ../includes/asset-loader/settings-i18n.php:270, ../includes/classes/class-settings-panel.php:1009, ../includes/classes/class-settings-panel.php:1020, ../includes/classes/class-settings-panel.php:2321, ../includes/classes/class-settings-panel.php:2332, ../includes/classes/class-settings-panel.php:4399, ../includes/model/Listings.php:303, ../includes/model/Listings.php:348, ../includes/model/Listings.php:349
 msgid "Filters"
 msgstr ""
 
@@ -2295,7 +2295,7 @@ msgstr ""
 msgid "Gateway title"
 msgstr ""
 
-#: ../includes/asset-loader/settings-i18n.php:276, ../includes/classes/class-ai-setup-wizard.php:576, ../includes/classes/class-ai-setup-wizard.php:2504, ../includes/classes/class-settings-panel.php:4098, ../includes/classes/class-settings-panel.php:4299, ../includes/classes/class-settings-panel.php:4646, ../includes/classes/class-settings-panel.php:4672, ../includes/elementor/add-listing.php:35, ../includes/elementor/all-categories.php:44, ../includes/elementor/all-listing.php:62, ../includes/elementor/all-locations.php:44, ../includes/elementor/author-profile.php:24, ../includes/elementor/category.php:24, ../includes/elementor/checkout.php:24, ../includes/elementor/custom-registration.php:24, ../includes/elementor/location.php:24, ../includes/elementor/payment-receipt.php:24, ../includes/elementor/search-listing.php:35, ../includes/elementor/search-result.php:24, ../includes/elementor/tag.php:24, ../includes/elementor/transaction-failure.php:24, ../includes/elementor/user-dashboard.php:24, ../includes/elementor/user-login.php:24, ../includes/model/ListingForm.php:915
+#: ../includes/asset-loader/settings-i18n.php:276, ../includes/classes/class-ai-setup-wizard.php:576, ../includes/classes/class-ai-setup-wizard.php:2504, ../includes/classes/class-settings-panel.php:4122, ../includes/classes/class-settings-panel.php:4323, ../includes/classes/class-settings-panel.php:4670, ../includes/classes/class-settings-panel.php:4696, ../includes/elementor/add-listing.php:35, ../includes/elementor/all-categories.php:44, ../includes/elementor/all-listing.php:62, ../includes/elementor/all-locations.php:44, ../includes/elementor/author-profile.php:24, ../includes/elementor/category.php:24, ../includes/elementor/checkout.php:24, ../includes/elementor/custom-registration.php:24, ../includes/elementor/location.php:24, ../includes/elementor/payment-receipt.php:24, ../includes/elementor/search-listing.php:35, ../includes/elementor/search-result.php:24, ../includes/elementor/tag.php:24, ../includes/elementor/transaction-failure.php:24, ../includes/elementor/user-dashboard.php:24, ../includes/elementor/user-login.php:24, ../includes/model/ListingForm.php:915
 msgid "General"
 msgstr ""
 
@@ -2475,7 +2475,7 @@ msgstr ""
 msgid "Internal name"
 msgstr ""
 
-#: ../includes/asset-loader/settings-i18n.php:321, ../includes/classes/class-settings-panel.php:5126
+#: ../includes/asset-loader/settings-i18n.php:321, ../includes/classes/class-settings-panel.php:5158
 msgid "Is featured"
 msgstr ""
 
@@ -2507,7 +2507,7 @@ msgstr ""
 msgid "Listing URL slug"
 msgstr ""
 
-#: ../includes/asset-loader/settings-i18n.php:330, ../includes/classes/class-settings-panel.php:5089
+#: ../includes/asset-loader/settings-i18n.php:330, ../includes/classes/class-settings-panel.php:5121
 msgid "Listing age (days)"
 msgstr ""
 
@@ -2567,7 +2567,7 @@ msgstr ""
 msgid "Listing submitted"
 msgstr ""
 
-#: ../includes/asset-loader/settings-i18n.php:345, ../includes/classes/class-settings-panel.php:4093, ../includes/classes/class-settings-panel.php:4933, ../templates/dashboard/tab-my-listings.php:53, ../views/admin-templates/post-types-manager/all-listing-types.php:132, ../views/admin-templates/theme-extensions/theme-extension.php:1758
+#: ../includes/asset-loader/settings-i18n.php:345, ../includes/classes/class-settings-panel.php:4117, ../includes/classes/class-settings-panel.php:4965, ../templates/dashboard/tab-my-listings.php:53, ../views/admin-templates/post-types-manager/all-listing-types.php:132, ../views/admin-templates/theme-extensions/theme-extension.php:1758
 msgid "Listings"
 msgstr ""
 
@@ -2627,11 +2627,11 @@ msgstr ""
 msgid "Login"
 msgstr ""
 
-#: ../includes/asset-loader/settings-i18n.php:360, ../includes/classes/class-settings-panel.php:4562
+#: ../includes/asset-loader/settings-i18n.php:360, ../includes/classes/class-settings-panel.php:4586
 msgid "Login Button"
 msgstr ""
 
-#: ../includes/asset-loader/settings-i18n.php:361, ../includes/classes/class-settings-panel.php:4519
+#: ../includes/asset-loader/settings-i18n.php:361, ../includes/classes/class-settings-panel.php:4543
 msgid "Login Message"
 msgstr ""
 
@@ -2704,7 +2704,7 @@ msgstr ""
 msgid "Meta title and description shown in search results for each Directorist page."
 msgstr ""
 
-#: ../includes/asset-loader/settings-i18n.php:381, ../includes/classes/class-settings-panel.php:4788, ../includes/gateways/class-gateway.php:85, ../views/admin-templates/setup-wizard/ai-setup-wizard.php:146
+#: ../includes/asset-loader/settings-i18n.php:381, ../includes/classes/class-settings-panel.php:4820, ../includes/gateways/class-gateway.php:85, ../views/admin-templates/setup-wizard/ai-setup-wizard.php:146
 msgid "Monetization"
 msgstr ""
 
@@ -2853,7 +2853,7 @@ msgstr ""
 msgid "Payment Methods"
 msgstr ""
 
-#: ../includes/asset-loader/settings-i18n.php:420, ../includes/classes/class-settings-panel.php:4075, ../includes/payments/class-order.php:495
+#: ../includes/asset-loader/settings-i18n.php:420, ../includes/classes/class-settings-panel.php:4099, ../includes/payments/class-order.php:495
 msgid "Payment Type"
 msgstr ""
 
@@ -2962,7 +2962,7 @@ msgstr ""
 msgid "Regenerate pages"
 msgstr ""
 
-#: ../includes/asset-loader/settings-i18n.php:450, ../includes/classes/class-settings-panel.php:4112, ../includes/elementor/custom-registration.php:14
+#: ../includes/asset-loader/settings-i18n.php:450, ../includes/classes/class-settings-panel.php:4136, ../includes/elementor/custom-registration.php:14
 msgid "Registration"
 msgstr ""
 
@@ -2982,11 +2982,11 @@ msgstr ""
 msgid "Registration meta title"
 msgstr ""
 
-#: ../includes/asset-loader/settings-i18n.php:455, ../includes/classes/class-settings-panel.php:4555
+#: ../includes/asset-loader/settings-i18n.php:455, ../includes/classes/class-settings-panel.php:4579
 msgid "Remember Login Information"
 msgstr ""
 
-#: ../includes/asset-loader/settings-i18n.php:456, ../includes/classes/class-settings-panel.php:6034
+#: ../includes/asset-loader/settings-i18n.php:456, ../includes/classes/class-settings-panel.php:6066
 msgid "Remind to renew"
 msgstr ""
 
@@ -3047,7 +3047,7 @@ msgstr ""
 msgid "Results layout"
 msgstr ""
 
-#: ../includes/asset-loader/settings-i18n.php:472, ../includes/classes/class-settings-panel.php:5117
+#: ../includes/asset-loader/settings-i18n.php:472, ../includes/classes/class-settings-panel.php:5149
 msgid "Review count"
 msgstr ""
 
@@ -3231,7 +3231,7 @@ msgstr ""
 msgid "Set a different schema type for each directory."
 msgstr ""
 
-#: ../includes/asset-loader/settings-i18n.php:519, ../includes/classes/class-settings-panel.php:4941, ../includes/classes/class-settings-panel.php:5710, ../includes/classes/class-settings-panel.php:5711, ../views/admin-templates/theme-extensions/theme-extension.php:419, ../views/admin-templates/theme-extensions/theme-extension.php:473
+#: ../includes/asset-loader/settings-i18n.php:519, ../includes/classes/class-settings-panel.php:4973, ../includes/classes/class-settings-panel.php:5742, ../includes/classes/class-settings-panel.php:5743, ../views/admin-templates/theme-extensions/theme-extension.php:419, ../views/admin-templates/theme-extensions/theme-extension.php:473
 msgid "Settings"
 msgstr ""
 
@@ -3343,11 +3343,11 @@ msgstr ""
 msgid "Shows thumbnail navigation below the slider."
 msgstr ""
 
-#: ../includes/asset-loader/settings-i18n.php:547, ../includes/classes/class-settings-panel.php:4512
+#: ../includes/asset-loader/settings-i18n.php:547, ../includes/classes/class-settings-panel.php:4536
 msgid "Sign Up Button"
 msgstr ""
 
-#: ../includes/asset-loader/settings-i18n.php:548, ../includes/classes/class-settings-panel.php:4569
+#: ../includes/asset-loader/settings-i18n.php:548, ../includes/classes/class-settings-panel.php:4593
 msgid "Sign Up Message"
 msgstr ""
 
@@ -3403,7 +3403,7 @@ msgstr ""
 msgid "Someone reviewed their listing"
 msgstr ""
 
-#: ../includes/asset-loader/settings-i18n.php:562, ../includes/classes/class-extension.php:2055
+#: ../includes/asset-loader/settings-i18n.php:562, ../includes/classes/class-extension.php:2068
 msgid "Something went wrong"
 msgstr ""
 
@@ -3447,7 +3447,7 @@ msgstr ""
 msgid "Template and visibility"
 msgstr ""
 
-#: ../includes/asset-loader/settings-i18n.php:574, ../includes/classes/class-settings-panel.php:4504
+#: ../includes/asset-loader/settings-i18n.php:574, ../includes/classes/class-settings-panel.php:4528
 msgid "Terms Conditions"
 msgstr ""
 
@@ -3652,7 +3652,7 @@ msgstr ""
 msgid "Used with the default latitude to center map views."
 msgstr ""
 
-#: ../includes/asset-loader/settings-i18n.php:626, ../includes/classes/class-settings-panel.php:4490
+#: ../includes/asset-loader/settings-i18n.php:626, ../includes/classes/class-settings-panel.php:4514
 msgid "User Type Registration"
 msgstr ""
 
@@ -3668,7 +3668,7 @@ msgstr ""
 msgid "View and sorting"
 msgstr ""
 
-#: ../includes/asset-loader/settings-i18n.php:631, ../includes/classes/class-settings-panel.php:5098
+#: ../includes/asset-loader/settings-i18n.php:631, ../includes/classes/class-settings-panel.php:5130
 msgid "View count"
 msgstr ""
 
@@ -4657,7 +4657,7 @@ msgstr ""
 msgid "Section"
 msgstr ""
 
-#: ../includes/classes/class-ai-setup-wizard.php:1351, ../includes/classes/class-settings-panel.php:4369, ../includes/modules/multi-directory-setup/class-builder-data.php:2568
+#: ../includes/classes/class-ai-setup-wizard.php:1351, ../includes/classes/class-settings-panel.php:4393, ../includes/modules/multi-directory-setup/class-builder-data.php:2568
 msgid "Search Bar"
 msgstr ""
 
@@ -4757,7 +4757,7 @@ msgstr ""
 msgid "Invalid directory."
 msgstr ""
 
-#: ../includes/classes/class-ajax-handler.php:623, ../includes/classes/class-ajax-handler.php:869, ../includes/classes/class-extension.php:1208, ../includes/classes/class-extension.php:1661, ../includes/classes/class-extension.php:1761, ../includes/classes/class-extension.php:1787, ../includes/classes/class-extension.php:1827, ../includes/classes/class-extension.php:1980, ../includes/classes/class-extension.php:2126, ../includes/classes/class-extension.php:2230, ../includes/classes/class-extension.php:2379, ../includes/classes/class-extension.php:2496
+#: ../includes/classes/class-ajax-handler.php:623, ../includes/classes/class-ajax-handler.php:869, ../includes/classes/class-extension.php:1221, ../includes/classes/class-extension.php:1674, ../includes/classes/class-extension.php:1774, ../includes/classes/class-extension.php:1800, ../includes/classes/class-extension.php:1840, ../includes/classes/class-extension.php:1993, ../includes/classes/class-extension.php:2139, ../includes/classes/class-extension.php:2243, ../includes/classes/class-extension.php:2392, ../includes/classes/class-extension.php:2509
 msgid "You do not have permission to perform this action."
 msgstr ""
 
@@ -5730,7 +5730,7 @@ msgstr ""
 msgid "[==SITE_NAME==] The Listing #==LISTING_ID== has been edited on your website"
 msgstr ""
 
-#: ../includes/classes/class-email.php:1416, ../includes/classes/class-settings-panel.php:3984
+#: ../includes/classes/class-email.php:1416, ../includes/classes/class-settings-panel.php:4008
 msgid "Registration Confirmation!"
 msgstr ""
 
@@ -6087,671 +6087,675 @@ msgstr ""
 msgid "Activate the Divi theme or Divi Builder plugin."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:564
+#: ../includes/classes/class-extension.php:567
 msgid "Directorist Events turns any listing into an event with real dates, times and a clear status. A repeating event needs only one listing, and with Directorist Booking each date gets its own tickets. Organizers add their own events, and visitors can search by date."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:574
+#: ../includes/classes/class-extension.php:577
+msgid "Accept UPI, card, netbanking, and wallet payments through Razorpay in Directorist checkout."
+msgstr ""
+
+#: ../includes/classes/class-extension.php:587
 msgid "Accept Paystack payments for listing fees, featured upgrades, and pricing plans."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:583
+#: ../includes/classes/class-extension.php:596
 msgid "Connect Directorist with Elementor to build responsive directory pages, listings, archives, profiles, and searches visually."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:592
+#: ../includes/classes/class-extension.php:605
 msgid "Build directory layouts with dynamic Directorist data, customizable blocks, and intuitive browsing without custom code."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:601
+#: ../includes/classes/class-extension.php:614
 msgid "Monetize listing inquiries by charging owners to unlock qualified leads."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:611
+#: ../includes/classes/class-extension.php:624
 msgid "Accept M-Pesa payments directly through your Directorist checkout."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:620
+#: ../includes/classes/class-extension.php:633
 msgid "Send instant browser push notifications for listings, payments, reviews, renewals, and other important directory events."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:629
+#: ../includes/classes/class-extension.php:642
 msgid "AI-powered directory search that understands intent and improves listing discovery."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:638
+#: ../includes/classes/class-extension.php:651
 msgid "Turn your directory into native Divi 5 modules and visually customize listing archives, search, categories, locations, single listings, and author profile pages."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:648
+#: ../includes/classes/class-extension.php:661
 msgid "Import Google Maps and feeds into Directorist automatically, effortlessly."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:655, ../includes/classes/class-extension.php:751, ../includes/classes/class-extension.php:920, ../includes/classes/class-extension.php:955, ../includes/classes/class-extension.php:1005, ../includes/classes/class-extension.php:1024
+#: ../includes/classes/class-extension.php:668, ../includes/classes/class-extension.php:764, ../includes/classes/class-extension.php:933, ../includes/classes/class-extension.php:968, ../includes/classes/class-extension.php:1018, ../includes/classes/class-extension.php:1037
 msgid "Trending"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:661
+#: ../includes/classes/class-extension.php:674
 msgid "Unlock powerful insights to grow your directory with confidence."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:670
+#: ../includes/classes/class-extension.php:683
 msgid "Detailed, criteria-based review to make listings more trustworthy."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:679
+#: ../includes/classes/class-extension.php:692
 msgid "Unified Search Across All Your Directories – Instantly Find What You Need"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:688
+#: ../includes/classes/class-extension.php:701
 msgid "The Search Alert Plugin lets users create, manage, and receive alerts for matches."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:698
+#: ../includes/classes/class-extension.php:711
 msgid "Effortlessly share updates, news, or promotions with the Directorist Announcement Extension."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:708
+#: ../includes/classes/class-extension.php:721
 msgid "Enhance directory sites with AddonsKit for Bricks Builder with drag-and-drop custom elements, interactive maps, and more."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:718
+#: ../includes/classes/class-extension.php:731
 msgid "It lets you offer discounts to users when purchasing listing plans or paying for featured listings."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:726
+#: ../includes/classes/class-extension.php:739
 msgid "Compare Listings extension allows users to add a set of listings in a list and compare its features by viewing in a comparison table."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:734
+#: ../includes/classes/class-extension.php:747
 msgid "Show your listings with the interactive maps and make your business visible comprehensively. This awesome extension will make your website the brand recognition it deserves."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:740, ../includes/classes/class-extension.php:750, ../includes/classes/class-extension.php:761, ../includes/classes/class-extension.php:770, ../includes/classes/class-extension.php:828, ../includes/classes/class-extension.php:854, ../includes/classes/class-extension.php:996, ../includes/classes/class-extension.php:1023, ../includes/classes/class-extension.php:1058, ../includes/classes/class-extension.php:1092, ../includes/classes/class-settings-panel.php:1738, ../includes/model/Listings.php:307, ../includes/modules/multi-directory-setup/class-builder-data.php:1555, ../includes/modules/multi-directory-setup/class-multi-directory-migration.php:1618
+#: ../includes/classes/class-extension.php:753, ../includes/classes/class-extension.php:763, ../includes/classes/class-extension.php:774, ../includes/classes/class-extension.php:783, ../includes/classes/class-extension.php:841, ../includes/classes/class-extension.php:867, ../includes/classes/class-extension.php:1009, ../includes/classes/class-extension.php:1036, ../includes/classes/class-extension.php:1071, ../includes/classes/class-extension.php:1105, ../includes/classes/class-settings-panel.php:1738, ../includes/model/Listings.php:307, ../includes/modules/multi-directory-setup/class-builder-data.php:1555, ../includes/modules/multi-directory-setup/class-multi-directory-migration.php:1618
 msgid "Popular"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:744
+#: ../includes/classes/class-extension.php:757
 msgid "Do you have a growing directory site? Do you want to make money with your site very easily? Start generating a handsome amount of revenue from your directory site with Directorist Pricing Plans today."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:756
+#: ../includes/classes/class-extension.php:769
 msgid "Do you have a growing directory site? Do you want to make money with your site by integrating your favorite WooCommerce payment gateway? Start generating a handsome amount of revenue from your directory site with Directorist WooCommerce Pricing Plans today."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:765
+#: ../includes/classes/class-extension.php:778
 msgid "Do you want to boost your income on your business directory site? Are you looking for a robust payment gateway with worldwide acceptance? If you are, then Directorist PayPal Payment Gateway is the perfect fit for you."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:774
+#: ../includes/classes/class-extension.php:787
 msgid "Are you looking for a versatile Directorist payment gateway for your business directory that accepts a great number of currencies? If yes, then Directorist Stripe Payment Gateway is the smartest way to go"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:782
+#: ../includes/classes/class-extension.php:795
 msgid "Let business owners maintain tons of listings by claiming them and monetize your directory listing website with instant revenue."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:790
+#: ../includes/classes/class-extension.php:803
 msgid "Mark as sold is a dynamic extension that provides listing authors the opportunity to show visitors if a particular item is sold or not."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:798
+#: ../includes/classes/class-extension.php:811
 msgid "Use Directorist Social Login to accelerate the registration process by offering a single-click login option using Facebook or Google profile."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:806
+#: ../includes/classes/class-extension.php:819
 msgid "Use reCAPTCHA service from Google to help your directory site protect from spam and further abuse. This Google reCAPTCHA extension allows you to make it happen by taking care of your site."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:814
+#: ../includes/classes/class-extension.php:827
 msgid "Use an organized FAQ page on your directory website and provide quick information to help customers make a potential decision. Here, the idea is to keep the answers short and direct so that people find info quickly."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:822
+#: ../includes/classes/class-extension.php:835
 msgid "Inform your customers about your business hours in the best way possible especially when your businesses are opened and when they are closed"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:832
+#: ../includes/classes/class-extension.php:845
 msgid "Increase the beauty of your directory website by displaying numerous listings through attractive sliders or carousels with this highly customizable extension."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:841
+#: ../includes/classes/class-extension.php:854
 msgid "Live Chat is an extension that allows the visitors to contact business owners immediately and easily. It makes the business more credible as customer satisfaction increases notably."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:849
+#: ../includes/classes/class-extension.php:862
 msgid "This extension comes with all the solutions you need to set up a dynamic booking and reservation system on your directory website."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:858
+#: ../includes/classes/class-extension.php:871
 msgid "Use a quality image gallery and increase conversation by reducing your return rate on your directory listing website."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:867
+#: ../includes/classes/class-extension.php:880
 msgid "Are you wondering about placing advertisements in your directory? Directorist Ads Manager allows you to insert advertisements on specific Directorist pages such as All listings, Single Listings, All Location, All Category, etc."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:875
+#: ../includes/classes/class-extension.php:888
 msgid "Directorist - BuddyBoss Integration extension is used to integrate the giant Directorist with the popular BuddyBoss plugin. It combines all the functionalities needed to create a complete community based WordPress directory website using Directorist plugin and BuddyBoss platform"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:883
+#: ../includes/classes/class-extension.php:896
 msgid "Directorist Oxygen is used to integrate the giant Directorist with the popular Oxygen Page Builder plugin. It combines all the functionalities needed to create a complete WordPress directory website using Oxygen Builder."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:891
+#: ../includes/classes/class-extension.php:904
 msgid "Directorist Authorize Payment Gateway is a secured payment solution that accepts a great number of payment options for Directorist Pricing Plan like Visa, MasterCard, Discover, AmEx, JCB, PayPal, and more."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:899
+#: ../includes/classes/class-extension.php:912
 msgid "Directorist - BuddyPress Integration is a premium extension which makes Direcorist and BuddyPress work as a single integrated app, allowing you to build a hybrid listings directory and social network together."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:907
+#: ../includes/classes/class-extension.php:920
 msgid "If you are running multi-directories on your directory website, Multi-directory Linking will be an awesome extension that will allow your users to connect to other types of directories. This opens up a new window to earn money from your directory website."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:915
+#: ../includes/classes/class-extension.php:928
 msgid "If you're wondering how to place job listings with detailed specifications, then Directorist-Job Manager gets you rid out of this problem"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:925
+#: ../includes/classes/class-extension.php:938
 msgid "Directorist Mailchimp Integration Connects Directorist with Mailchimp. It helps you to make your directory business grow faster and smarter with more leads."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:933
+#: ../includes/classes/class-extension.php:946
 msgid "Directorist HelpGent Integration puts Directorist and HelpGent on the same avenue. The integration helps you to make your directory website more accessible to your audience which eventually creates more leads and conversions"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:942
+#: ../includes/classes/class-extension.php:955
 msgid "Directorist WPML Integration connects Directorist and WPML in one place. It helps you to make your directory sites multilingual more conveniently & efficiently by switching your directory website from one language to another."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:950
+#: ../includes/classes/class-extension.php:963
 msgid "If you want to create a marketplace of fixed-price services or digital downloads, then the Digital Marketplace Extension will be a worth-investment to kickstart."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:959
+#: ../includes/classes/class-extension.php:972
 msgid "Directorist GamiPress Integration Connects Directorist with GamiPress in one place. It helps you to aggrandize the engagement of your directory business with the utmost possible ease."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:973
+#: ../includes/classes/class-extension.php:986
 msgid "DTour is a Gutenberg block theme for travel and tour directories, with global colors, typography, headers, and footers that can be customized in the WordPress Site Editor."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:982
+#: ../includes/classes/class-extension.php:995
 msgid "dJobs is a beautiful WordPress directory theme for jobs, employment, and other job-related businesses."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:991
+#: ../includes/classes/class-extension.php:1004
 msgid "dHotels is a beautiful WordPress directory theme for hotels, motels, resorts, and other hospitality-related businesses."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:1000
+#: ../includes/classes/class-extension.php:1013
 msgid "dClassified is a beautiful WordPress directory theme for classifieds, ads, and other classified-related businesses."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:1009
+#: ../includes/classes/class-extension.php:1022
 msgid "Onelisting is a beautiful WordPress directory theme for cars, motorcycles, and other vehicle-related businesses."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:1017
+#: ../includes/classes/class-extension.php:1030
 msgid "Onelisting Pro is a beautiful WordPress directory theme for doctor, nurse, medical techonologist, hospital, clinic, and other medical-related businesses."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:1029
+#: ../includes/classes/class-extension.php:1042
 msgid "dPlace theme is tailored to meet all the nitty gritties to build attractive mobile responsive travel agency directory websites. As a full-fledged theme, it will allow you to create travel & tour directories with booking and reservation features."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:1037
+#: ../includes/classes/class-extension.php:1050
 msgid "Are you looking for the best restaurant directory theme that brings you more business? Then, nothing can beat dRestaurant, as it is the most powerful theme that checks all your visual needs with the concept of scalability in mind."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:1045
+#: ../includes/classes/class-extension.php:1058
 msgid "dRealEstate is a beautiful WordPress directory theme for real estate, property, and other real estate-related businesses."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:1053
+#: ../includes/classes/class-extension.php:1066
 msgid "dCar is a beautiful WordPress directory theme for cars, motorcycles, and other vehicle-related businesses."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:1062
+#: ../includes/classes/class-extension.php:1075
 msgid "dCarList is a WordPress block theme for automotive directories and vehicle listings."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:1071
+#: ../includes/classes/class-extension.php:1084
 msgid "DList is a listing directory WordPress theme that provides immense opportunities to build any kind of directory or listing site. You may design pages on the front-end and watch them instantly come to life."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:1079
+#: ../includes/classes/class-extension.php:1092
 msgid "DService is a kind of listing Directory WordPress theme that brings business owners and customers on the same platform. This multifunctional WordPress theme provides them the opportunity to interact with one another for business purposes."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:1087
+#: ../includes/classes/class-extension.php:1100
 msgid "dDoctors is a beautiful WordPress directory theme for doctor, nurse, medical techonologist, hospital, clinic, and other medical-related businesses."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:1096
+#: ../includes/classes/class-extension.php:1109
 msgid "dLawyers is a beautiful WordPress directory theme for legal, legal adviser companies, legal offices, court consultants, lawyers, counsel bureau, attorney agencies, and other law-related businesses."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:1238
+#: ../includes/classes/class-extension.php:1251
 msgid "All plugins are up to date"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:1261
+#: ../includes/classes/class-extension.php:1274
 msgid "The plugin is up to date"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:1270
+#: ../includes/classes/class-extension.php:1283
 msgid "No purchased extensions found"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:1280
+#: ../includes/classes/class-extension.php:1293
 msgid "License not found for this extension"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:1288, ../includes/classes/class-extension.php:1899
+#: ../includes/classes/class-extension.php:1301, ../includes/classes/class-extension.php:1912
 msgid "Download link could not be retrieved"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:1304
+#: ../includes/classes/class-extension.php:1317
 msgid "The plugin has been updated successfully"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:1296
+#: ../includes/classes/class-extension.php:1309
 msgid "The plugin could not update"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:1356
+#: ../includes/classes/class-extension.php:1369
 msgid "No plugins could be updated"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:1353
+#: ../includes/classes/class-extension.php:1366
 msgid "All plugins have been updated successfully"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:1350
+#: ../includes/classes/class-extension.php:1363
 msgid "Some of the plugins could not update"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:1684
+#: ../includes/classes/class-extension.php:1697
 msgid "Invalid plugin action."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:1702
+#: ../includes/classes/class-extension.php:1715
 msgid "Plugin files were not found."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:1728
+#: ../includes/classes/class-extension.php:1741
 msgid "Deactivate the plugin before deleting it."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:1740
+#: ../includes/classes/class-extension.php:1753
 msgid "WordPress could not delete this plugin."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:1723
+#: ../includes/classes/class-extension.php:1736
 msgid "WordPress could not deactivate this plugin."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:1752
+#: ../includes/classes/class-extension.php:1765
 msgid "Plugin action completed successfully."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:1775
+#: ../includes/classes/class-extension.php:1788
 msgid "Theme's stylesheet is missing"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:1802
+#: ../includes/classes/class-extension.php:1815
 msgid "Please specefy which plugin to activate"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:1859
+#: ../includes/classes/class-extension.php:1872
 msgid "All themes are up to date"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:1865
+#: ../includes/classes/class-extension.php:1878
 msgid "The theme is up to date"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:1879
+#: ../includes/classes/class-extension.php:1892
 msgid "The theme is already upto date"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:1886
+#: ../includes/classes/class-extension.php:1899
 msgid "License not found for this theme"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:1912
+#: ../includes/classes/class-extension.php:1925
 msgid "The theme has been updated successfully"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:1908
+#: ../includes/classes/class-extension.php:1921
 msgid "The theme could not update"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:1948
+#: ../includes/classes/class-extension.php:1961
 msgid "Some of the theme could not update"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:1953
+#: ../includes/classes/class-extension.php:1966
 msgid "All the themes are updated successfully"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:1958
+#: ../includes/classes/class-extension.php:1971
 msgid "No themes could not update"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:2005
+#: ../includes/classes/class-extension.php:2018
 msgid "Username or email address is required"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:2014, ../includes/classes/class-extension.php:2169
+#: ../includes/classes/class-extension.php:2027, ../includes/classes/class-extension.php:2182
 msgid "Password is required"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:2023
+#: ../includes/classes/class-extension.php:2036
 msgid "Username or email address and password are required"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:2162
+#: ../includes/classes/class-extension.php:2175
 msgid "Connect your Directorist account to refresh purchases."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:2179
+#: ../includes/classes/class-extension.php:2192
 msgid "Sassion is destroyed, please sign-in again"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:2222
+#: ../includes/classes/class-extension.php:2235
 msgid "Your purchase has been refreshed successfuly"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:2335, ../includes/classes/class-extension.php:3549
+#: ../includes/classes/class-extension.php:2348, ../includes/classes/class-extension.php:3562
 msgid "Connect your Directorist account to manage licenses."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:2417
+#: ../includes/classes/class-extension.php:2430
 msgid "Item key is missing"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:2424
+#: ../includes/classes/class-extension.php:2437
 msgid "Type not specified"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:2431
+#: ../includes/classes/class-extension.php:2444
 msgid "Invalid type"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:2446
+#: ../includes/classes/class-extension.php:2459
 msgid "Nothing available in subscriptions"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:2453
+#: ../includes/classes/class-extension.php:2466
 msgid "The item is not available in your subscriptions"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:2465
+#: ../includes/classes/class-extension.php:2478
 msgid "The license is not valid, please check you subscription."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:2488
+#: ../includes/classes/class-extension.php:2501
 msgid "Installed Successfully"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:2535, ../includes/classes/class-extension.php:3609
+#: ../includes/classes/class-extension.php:2548, ../includes/classes/class-extension.php:3622
 msgid "Activation failed"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:2568
+#: ../includes/classes/class-extension.php:2581
 msgid "Download failed"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:2573
+#: ../includes/classes/class-extension.php:2586
 msgid "Downloaded"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:2604
+#: ../includes/classes/class-extension.php:2617
 msgid "Invalid product type"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:2615
+#: ../includes/classes/class-extension.php:2628
 msgid "Could not initialize the WordPress filesystem."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:2620
+#: ../includes/classes/class-extension.php:2633
 msgid "The WordPress filesystem is unavailable."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:2642
+#: ../includes/classes/class-extension.php:2655
 msgid "Could not create a temporary product directory."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:2667
+#: ../includes/classes/class-extension.php:2680
 msgid "The product package contains an invalid directory name."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:2681
+#: ../includes/classes/class-extension.php:2694
 msgid "The staged product files are invalid."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:2694
+#: ../includes/classes/class-extension.php:2707
 msgid "Could not prepare the existing product files for replacement."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:2702
+#: ../includes/classes/class-extension.php:2715
 msgid "Could not move the staged product files into place."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:2731
+#: ../includes/classes/class-extension.php:2744
 msgid "The theme has been downloaded successfully"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:2780
+#: ../includes/classes/class-extension.php:2793
 msgid "The downloaded archive does not contain valid product files."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:2784
+#: ../includes/classes/class-extension.php:2797
 msgid "The downloaded archive contains multiple plugin directories."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:3027, ../includes/classes/class-extension.php:3056, ../includes/classes/class-extension.php:3059, ../views/admin-templates/theme-extensions/theme-extension.php:1778
+#: ../includes/classes/class-extension.php:3040, ../includes/classes/class-extension.php:3069, ../includes/classes/class-extension.php:3072, ../views/admin-templates/theme-extensions/theme-extension.php:1778
 msgid "Themes & Extensions"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:3555
+#: ../includes/classes/class-extension.php:3568
 msgid "Nothing to activate"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:3606, ../includes/classes/class-extension.php:3616
+#: ../includes/classes/class-extension.php:3619, ../includes/classes/class-extension.php:3629
 msgid "License activated successfully"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:3622, ../views/admin-templates/theme-extensions/theme-extension.php:1800
+#: ../includes/classes/class-extension.php:3635, ../views/admin-templates/theme-extensions/theme-extension.php:1800
 msgid "Could not reach Directorist.com. Please try again."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:3626, ../views/admin-templates/theme-extensions/theme-extension.php:1798
+#: ../includes/classes/class-extension.php:3639, ../views/admin-templates/theme-extensions/theme-extension.php:1798
 msgid "The username, email address, or password is incorrect. Please check your details and try again."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:4014
+#: ../includes/classes/class-extension.php:4027
 msgid "Your lifetime plan is active, so every theme and extension is unlocked."
 msgstr ""
 
 #. translators: %s: Subscription expiration date.
-#: ../includes/classes/class-extension.php:4019
+#: ../includes/classes/class-extension.php:4032
 msgid "Your plan is active until %s, so every theme and extension is unlocked."
 msgstr ""
 
 #. translators: 1: Plan name, 2: Subscription expiration date.
-#: ../includes/classes/class-extension.php:4024
+#: ../includes/classes/class-extension.php:4037
 msgid "Your %1$s plan is active until %2$s."
 msgstr ""
 
 #. translators: %s: Subscription expiration date.
-#: ../includes/classes/class-extension.php:4029
+#: ../includes/classes/class-extension.php:4042
 msgid "Your plan is active until %s."
 msgstr ""
 
 #. translators: %s: Subscription expiration date.
-#: ../includes/classes/class-extension.php:4036
+#: ../includes/classes/class-extension.php:4049
 msgid "Your plan expired on %s. Renew it to receive subscription updates and installs."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:4039
+#: ../includes/classes/class-extension.php:4052
 msgid "Your plan has expired. Renew it to receive subscription updates and installs."
 msgstr ""
 
 #. translators: %s: Subscription access end date.
-#: ../includes/classes/class-extension.php:4046
+#: ../includes/classes/class-extension.php:4059
 msgid "Your plan is cancelled. Your access remains available until %s."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:4049
+#: ../includes/classes/class-extension.php:4062
 msgid "Your plan is cancelled. Check your Directorist account for current access details."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:4053
+#: ../includes/classes/class-extension.php:4066
 msgid "Your Directorist account is connected. Your subscribed themes and extensions are ready to manage."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:4054
+#: ../includes/classes/class-extension.php:4067
 msgid "Your Directorist account is connected, but no subscribed products were found. Refresh purchases to sync your account."
 msgstr ""
 
 #. translators: %s: Connected Directorist subscription plan name.
-#: ../includes/classes/class-extension.php:4075
+#: ../includes/classes/class-extension.php:4088
 msgid "%s plan"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:4079
+#: ../includes/classes/class-extension.php:4092
 msgid "Lifetime plan"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:4085
+#: ../includes/classes/class-extension.php:4098
 msgid "Active plan"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:4089
+#: ../includes/classes/class-extension.php:4102
 msgid "Expired plan"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:4093
+#: ../includes/classes/class-extension.php:4106
 msgid "Cancelled plan"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:4096, ../views/admin-templates/theme-extensions/theme-extension.php:34
+#: ../includes/classes/class-extension.php:4109, ../views/admin-templates/theme-extensions/theme-extension.php:34
 msgid "Connected account"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:4146, ../views/admin-templates/theme-extensions/theme-extension.php:1240
+#: ../includes/classes/class-extension.php:4159, ../views/admin-templates/theme-extensions/theme-extension.php:1240
 msgid "Welcome back"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:4144
+#: ../includes/classes/class-extension.php:4157
 msgid "Good evening"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:4142
+#: ../includes/classes/class-extension.php:4155
 msgid "Good afternoon"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:4140
+#: ../includes/classes/class-extension.php:4153
 msgid "Good morning"
 msgstr ""
 
 #. translators: 1: Time-aware greeting. 2: Connected Directorist account owner's display name.
-#: ../includes/classes/class-extension.php:4151
+#: ../includes/classes/class-extension.php:4164
 msgid "%1$s, %2$s"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:4201, ../views/admin-templates/theme-extensions/theme-extension.php:1254
+#: ../includes/classes/class-extension.php:4214, ../views/admin-templates/theme-extensions/theme-extension.php:1254
 msgid "Add listing"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:4202, ../includes/classes/class-extension.php:4332
+#: ../includes/classes/class-extension.php:4215, ../includes/classes/class-extension.php:4345
 msgid "Create directory"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:4258
+#: ../includes/classes/class-extension.php:4271
 msgid "Add a listing"
 msgstr ""
 
 #. translators: %s: Directory type name.
-#: ../includes/classes/class-extension.php:4260
+#: ../includes/classes/class-extension.php:4273
 msgid "Create a new %s listing"
 msgstr ""
 
 #. translators: %s: Directory type name.
-#: ../includes/classes/class-extension.php:4262
+#: ../includes/classes/class-extension.php:4275
 msgid "Add a listing for %s"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:4274
+#: ../includes/classes/class-extension.php:4287
 msgid "Manage categories"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:4275
+#: ../includes/classes/class-extension.php:4288
 msgid "Organize how listings are grouped"
 msgstr ""
 
 #. translators: %s: Directory type name.
-#: ../includes/classes/class-extension.php:4277
+#: ../includes/classes/class-extension.php:4290
 msgid "Manage categories for %s"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:4290
+#: ../includes/classes/class-extension.php:4303
 msgid "Customize listing layout"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:4291
+#: ../includes/classes/class-extension.php:4304
 msgid "Design the single listing page"
 msgstr ""
 
 #. translators: %s: Directory type name.
-#: ../includes/classes/class-extension.php:4293
+#: ../includes/classes/class-extension.php:4306
 msgid "Customize the listing layout for %s"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:4299
+#: ../includes/classes/class-extension.php:4312
 msgid "Submission form settings"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:4300
+#: ../includes/classes/class-extension.php:4313
 msgid "Control what users can submit"
 msgstr ""
 
 #. translators: %s: Directory type name.
-#: ../includes/classes/class-extension.php:4302
+#: ../includes/classes/class-extension.php:4315
 msgid "Edit submission form settings for %s"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:4333
+#: ../includes/classes/class-extension.php:4346
 msgid "Set up your first directory type"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:4334
+#: ../includes/classes/class-extension.php:4347
 msgid "Create a directory"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:4340
+#: ../includes/classes/class-extension.php:4353
 msgid "Email notifications"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:4341
+#: ../includes/classes/class-extension.php:4354
 msgid "Set who gets notified, and when"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:4342
+#: ../includes/classes/class-extension.php:4355
 msgid "Manage Directorist email notifications"
 msgstr ""
 
-#: ../includes/classes/class-extension.php:4360
+#: ../includes/classes/class-extension.php:4373
 msgid "You are not allowed to load this activity."
 msgstr ""
 
-#: ../includes/classes/class-extension.php:4380
+#: ../includes/classes/class-extension.php:4393
 msgid "You are not allowed to dismiss these setup steps."
 msgstr ""
 
@@ -7256,7 +7260,7 @@ msgstr ""
 msgid "Gateway Title"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:673, ../includes/classes/class-settings-panel.php:4851
+#: ../includes/classes/class-settings-panel.php:673, ../includes/classes/class-settings-panel.php:4883
 msgid "Bank Transfer"
 msgstr ""
 
@@ -7476,7 +7480,7 @@ msgstr ""
 msgid "Sort Options"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:1149, ../includes/classes/class-settings-panel.php:2478, ../includes/model/Listings.php:1553
+#: ../includes/classes/class-settings-panel.php:1149, ../includes/classes/class-settings-panel.php:2478, ../includes/model/Listings.php:1612
 msgid "Nearby"
 msgstr ""
 
@@ -8036,7 +8040,7 @@ msgstr ""
 msgid "Search Button Text"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:2221, ../includes/classes/class-settings-panel.php:4364, ../includes/elementor/search-listing.php:101, ../includes/model/SearchForm.php:148
+#: ../includes/classes/class-settings-panel.php:2221, ../includes/classes/class-settings-panel.php:4388, ../includes/elementor/search-listing.php:101, ../includes/model/SearchForm.php:148
 msgid "Search Listing"
 msgstr ""
 
@@ -8084,7 +8088,7 @@ msgstr ""
 msgid "Display Header"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:2517, ../includes/classes/class-settings-panel.php:4339
+#: ../includes/classes/class-settings-panel.php:2517, ../includes/classes/class-settings-panel.php:4363
 msgid "Upgrade/Regenerate Pages"
 msgstr ""
 
@@ -8508,7 +8512,7 @@ msgstr ""
 msgid "Email Header Color"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:3595, ../includes/classes/class-settings-panel.php:3617, ../includes/classes/class-settings-panel.php:3707, ../includes/classes/class-settings-panel.php:3736, ../includes/classes/class-settings-panel.php:3756, ../includes/classes/class-settings-panel.php:3776, ../includes/classes/class-settings-panel.php:3796, ../includes/classes/class-settings-panel.php:3817, ../includes/classes/class-settings-panel.php:3840, ../includes/classes/class-settings-panel.php:3861, ../includes/classes/class-settings-panel.php:3891, ../includes/classes/class-settings-panel.php:3926, ../includes/classes/class-settings-panel.php:3956, ../includes/classes/class-settings-panel.php:3982, ../includes/classes/class-settings-panel.php:4002
+#: ../includes/classes/class-settings-panel.php:3595, ../includes/classes/class-settings-panel.php:3617, ../includes/classes/class-settings-panel.php:3707, ../includes/classes/class-settings-panel.php:3736, ../includes/classes/class-settings-panel.php:3756, ../includes/classes/class-settings-panel.php:3776, ../includes/classes/class-settings-panel.php:3796, ../includes/classes/class-settings-panel.php:3817, ../includes/classes/class-settings-panel.php:3840, ../includes/classes/class-settings-panel.php:3861, ../includes/classes/class-settings-panel.php:3891, ../includes/classes/class-settings-panel.php:3926, ../includes/classes/class-settings-panel.php:3956, ../includes/classes/class-settings-panel.php:3982, ../includes/classes/class-settings-panel.php:4006, ../includes/classes/class-settings-panel.php:4026
 msgid "Email Subject"
 msgstr ""
 
@@ -8520,7 +8524,7 @@ msgstr ""
 msgid "[==SITE_NAME==] : Listing \"==LISTING_TITLE==\" Received"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:3601, ../includes/classes/class-settings-panel.php:3623, ../includes/classes/class-settings-panel.php:3713, ../includes/classes/class-settings-panel.php:3742, ../includes/classes/class-settings-panel.php:3762, ../includes/classes/class-settings-panel.php:3782, ../includes/classes/class-settings-panel.php:3802, ../includes/classes/class-settings-panel.php:3823, ../includes/classes/class-settings-panel.php:3846, ../includes/classes/class-settings-panel.php:3867, ../includes/classes/class-settings-panel.php:3897, ../includes/classes/class-settings-panel.php:3932, ../includes/classes/class-settings-panel.php:3962, ../includes/classes/class-settings-panel.php:3988, ../includes/classes/class-settings-panel.php:4008
+#: ../includes/classes/class-settings-panel.php:3601, ../includes/classes/class-settings-panel.php:3623, ../includes/classes/class-settings-panel.php:3713, ../includes/classes/class-settings-panel.php:3742, ../includes/classes/class-settings-panel.php:3762, ../includes/classes/class-settings-panel.php:3782, ../includes/classes/class-settings-panel.php:3802, ../includes/classes/class-settings-panel.php:3823, ../includes/classes/class-settings-panel.php:3846, ../includes/classes/class-settings-panel.php:3867, ../includes/classes/class-settings-panel.php:3897, ../includes/classes/class-settings-panel.php:3932, ../includes/classes/class-settings-panel.php:3962, ../includes/classes/class-settings-panel.php:3988, ../includes/classes/class-settings-panel.php:4012, ../includes/classes/class-settings-panel.php:4032
 msgid "Email Body"
 msgstr ""
 
@@ -8564,11 +8568,11 @@ msgid ""
 "                    "
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:3637, ../includes/classes/class-settings-panel.php:3647, ../includes/classes/class-settings-panel.php:3657, ../includes/classes/class-settings-panel.php:3667, ../includes/classes/class-settings-panel.php:3677, ../includes/classes/class-settings-panel.php:3687, ../includes/classes/class-settings-panel.php:3697
+#: ../includes/classes/class-settings-panel.php:3637, ../includes/classes/class-settings-panel.php:3647, ../includes/classes/class-settings-panel.php:3657, ../includes/classes/class-settings-panel.php:3667, ../includes/classes/class-settings-panel.php:3677, ../includes/classes/class-settings-panel.php:3687, ../includes/classes/class-settings-panel.php:3697, ../includes/classes/class-settings-panel.php:3994
 msgid "Admin Email Subject"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:3642, ../includes/classes/class-settings-panel.php:3652, ../includes/classes/class-settings-panel.php:3662, ../includes/classes/class-settings-panel.php:3672, ../includes/classes/class-settings-panel.php:3682, ../includes/classes/class-settings-panel.php:3692, ../includes/classes/class-settings-panel.php:3702
+#: ../includes/classes/class-settings-panel.php:3642, ../includes/classes/class-settings-panel.php:3652, ../includes/classes/class-settings-panel.php:3662, ../includes/classes/class-settings-panel.php:3672, ../includes/classes/class-settings-panel.php:3682, ../includes/classes/class-settings-panel.php:3692, ../includes/classes/class-settings-panel.php:3702, ../includes/classes/class-settings-panel.php:4000
 msgid "Admin Email Body"
 msgstr ""
 
@@ -8845,7 +8849,7 @@ msgid ""
 "                    "
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:3957, ../includes/classes/class-settings-panel.php:3983, ../includes/classes/class-settings-panel.php:4003
+#: ../includes/classes/class-settings-panel.php:3957, ../includes/classes/class-settings-panel.php:4007, ../includes/classes/class-settings-panel.php:4027
 msgid "Edit the subject for sending to the user when listing contact message send."
 msgstr ""
 
@@ -8874,11 +8878,27 @@ msgid ""
 "                    "
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:3989, ../includes/classes/class-settings-panel.php:4009
+#: ../includes/classes/class-settings-panel.php:3983
+msgid "Subject of the review notification sent to the listing owner."
+msgstr ""
+
+#: ../includes/classes/class-settings-panel.php:3989
+msgid "Review notification sent to the listing owner. HTML is allowed. Only public reviewer details are available."
+msgstr ""
+
+#: ../includes/classes/class-settings-panel.php:3995
+msgid "Subject of the review notification sent to administrators."
+msgstr ""
+
+#: ../includes/classes/class-settings-panel.php:4001
+msgid "Review notification sent to administrators. HTML is allowed. ==REVIEWER_EMAIL== is available only in this admin template."
+msgstr ""
+
+#: ../includes/classes/class-settings-panel.php:4013, ../includes/classes/class-settings-panel.php:4033
 msgid "Note: Use ==USER_PASSWORD== to show a temporary password when password field is disable from registration page"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:3990
+#: ../includes/classes/class-settings-panel.php:4014
 msgid ""
 "\n"
 "                    Hi ==USERNAME==,\n"
@@ -8888,11 +8908,11 @@ msgid ""
 "                    We look forward to seeing you soon"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4004
+#: ../includes/classes/class-settings-panel.php:4028
 msgid "[==NAME==] Verify Your Email"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4010
+#: ../includes/classes/class-settings-panel.php:4034
 msgid ""
 "Hi ==USERNAME==,\n"
 "                    Thank you for signing up at ==SITE_NAME==, to complete the registration, please verify your email address.\n"
@@ -8902,359 +8922,367 @@ msgid ""
 "                    <p align=\"center\">If you did not sign up for this account you can ignore this email.</p>"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4030
+#: ../includes/classes/class-settings-panel.php:4054
 msgid "Use WordPress Default Archive"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4031
+#: ../includes/classes/class-settings-panel.php:4055
 msgid "Enable WordPress’s built-in archive pages for categories, locations, and tags. Turning this on will disable Directorist’s custom archive pages."
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4036
+#: ../includes/classes/class-settings-panel.php:4060
 msgid "Category URL Slug"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4037
+#: ../includes/classes/class-settings-panel.php:4061
 msgid "The text used in your category archive URLs. Example: yourdomain.com/single-category/restaurant/"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4048
+#: ../includes/classes/class-settings-panel.php:4072
 msgid "Location URL Slug"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4049
+#: ../includes/classes/class-settings-panel.php:4073
 msgid "The text used in your location archive URLs. Example: yourdomain.com/single-location/new-york/"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4060
+#: ../includes/classes/class-settings-panel.php:4084
 msgid "Tag URL Slug"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4061
+#: ../includes/classes/class-settings-panel.php:4085
 msgid "The text used in your tag archive URLs. Example: yourdomain.com/single-tag/popular/"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4118
+#: ../includes/classes/class-settings-panel.php:4142
 msgid "Listings View"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4125
+#: ../includes/classes/class-settings-panel.php:4149
 msgid "Listing Currency"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4131
+#: ../includes/classes/class-settings-panel.php:4155
 msgid "Listings Renewal"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4137
+#: ../includes/classes/class-settings-panel.php:4161
 msgid "Expired Listings Management"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4143
+#: ../includes/classes/class-settings-panel.php:4167
 msgid "Taxonomy Archive"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4160
+#: ../includes/classes/class-settings-panel.php:4184
 msgid " Layout & Search"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4174, ../includes/classes/class-settings-panel.php:4409
+#: ../includes/classes/class-settings-panel.php:4198, ../includes/classes/class-settings-panel.php:4433
 msgid "Header"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4189
+#: ../includes/classes/class-settings-panel.php:4213
 msgid "Preview Image"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4204
+#: ../includes/classes/class-settings-panel.php:4228
 msgid "Single Listing"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4209
+#: ../includes/classes/class-settings-panel.php:4233
 msgid "Listing Template and View"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4215
+#: ../includes/classes/class-settings-panel.php:4239
 msgid "Listing Permalink"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4222
+#: ../includes/classes/class-settings-panel.php:4246
 msgid "Submission Confirmations"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4230
+#: ../includes/classes/class-settings-panel.php:4254
 msgid "Slider Image"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4250
+#: ../includes/classes/class-settings-panel.php:4274
 msgid "Category & Location"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4255
+#: ../includes/classes/class-settings-panel.php:4279
 msgid "Categories Page"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4261
+#: ../includes/classes/class-settings-panel.php:4285
 msgid "Locations Page"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4284
+#: ../includes/classes/class-settings-panel.php:4308
 msgid "Map Info Window Settings"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4306
+#: ../includes/classes/class-settings-panel.php:4330
 msgid "New Badge"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4313
+#: ../includes/classes/class-settings-panel.php:4337
 msgid "Popular Badge"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4320
+#: ../includes/classes/class-settings-panel.php:4344
 msgid "Featured Badge"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4334
+#: ../includes/classes/class-settings-panel.php:4358
 msgid "Page Setup"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4346
+#: ../includes/classes/class-settings-panel.php:4370
 msgid "Page, Links & View Settings"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4381
+#: ../includes/classes/class-settings-panel.php:4405
 msgid "Popular Categories"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4396
+#: ../includes/classes/class-settings-panel.php:4420
 msgid "Layout & Search"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4436
+#: ../includes/classes/class-settings-panel.php:4460
 msgid "Registration Form"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4536, ../includes/widgets/login-form.php:26, ../includes/widgets/login-form.php:62
+#: ../includes/classes/class-settings-panel.php:4560, ../includes/widgets/login-form.php:26, ../includes/widgets/login-form.php:62
 msgid "Login Form"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4605
+#: ../includes/classes/class-settings-panel.php:4629
 msgid "Author Dashboard"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4612
+#: ../includes/classes/class-settings-panel.php:4636
 msgid "User Dashboard"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4622, ../includes/classes/class-settings-panel.php:4627
+#: ../includes/classes/class-settings-panel.php:4646, ../includes/classes/class-settings-panel.php:4651
 msgid "All Authors"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4651
+#: ../includes/classes/class-settings-panel.php:4675
 msgid "Sender Details"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4658
+#: ../includes/classes/class-settings-panel.php:4682
 msgid "Email Notifications"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4667
+#: ../includes/classes/class-settings-panel.php:4691
 msgid "Templates"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4679
+#: ../includes/classes/class-settings-panel.php:4703
 msgid "For New Listing"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4686
+#: ../includes/classes/class-settings-panel.php:4710
 msgid "For Approved/Published Listings"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4693
+#: ../includes/classes/class-settings-panel.php:4717
 msgid "For Edited Listings"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4700
+#: ../includes/classes/class-settings-panel.php:4724
 msgid "For About To Expire Listings"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4707
+#: ../includes/classes/class-settings-panel.php:4731
 msgid "For Expired Listings"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4714
+#: ../includes/classes/class-settings-panel.php:4738
 msgid "For Renewal Listings (Remind To Renew)"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4721
+#: ../includes/classes/class-settings-panel.php:4745
 msgid "For Renewed Listings (After Renewed)"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4728
+#: ../includes/classes/class-settings-panel.php:4752
 msgid "Listing Deletion Emails"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4732
+#: ../includes/classes/class-settings-panel.php:4756
 msgid "For Deleted/Trashed Listings"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4739
+#: ../includes/classes/class-settings-panel.php:4763
 msgid "For New Order (Created)"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4746
+#: ../includes/classes/class-settings-panel.php:4770
 msgid "For New Order (Created Using Offline Bank Transfer)"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4753
+#: ../includes/classes/class-settings-panel.php:4777
 msgid "For Completed Order"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4760
+#: ../includes/classes/class-settings-panel.php:4784
 msgid "For Listing Contact Email"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4767
+#: ../includes/classes/class-settings-panel.php:4791
+msgid "Listing Owner Review Email"
+msgstr ""
+
+#: ../includes/classes/class-settings-panel.php:4795
+msgid "Admin Review Email"
+msgstr ""
+
+#: ../includes/classes/class-settings-panel.php:4799
 msgid "Registration Confirmation"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4774
+#: ../includes/classes/class-settings-panel.php:4806
 msgid "Email Verification"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4793
+#: ../includes/classes/class-settings-panel.php:4825
 msgid "General Settings"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4820, ../includes/widgets/featured-listing.php:26, ../includes/widgets/featured-listing.php:70
+#: ../includes/classes/class-settings-panel.php:4852, ../includes/widgets/featured-listing.php:26, ../includes/widgets/featured-listing.php:70
 msgid "Featured Listings"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4837
+#: ../includes/classes/class-settings-panel.php:4869
 msgid "Payment Gateways"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4872
+#: ../includes/classes/class-settings-panel.php:4904
 msgid "Personalization"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4877
+#: ../includes/classes/class-settings-panel.php:4909
 msgid "Brand"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4885, ../includes/modules/multi-directory-setup/builder-custom-fields.php:705, ../includes/modules/multi-directory-setup/builder-custom-fields.php:720, ../includes/modules/multi-directory-setup/class-builder-data.php:1908, ../includes/modules/multi-directory-setup/class-builder-data.php:2868
+#: ../includes/classes/class-settings-panel.php:4917, ../includes/modules/multi-directory-setup/builder-custom-fields.php:705, ../includes/modules/multi-directory-setup/builder-custom-fields.php:720, ../includes/modules/multi-directory-setup/class-builder-data.php:1908, ../includes/modules/multi-directory-setup/class-builder-data.php:2868
 msgid "Button"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4891
+#: ../includes/classes/class-settings-panel.php:4923
 msgid "All Listings Map Marker"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4928
+#: ../includes/classes/class-settings-panel.php:4960
 msgid "Import and Export"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4958
+#: ../includes/classes/class-settings-panel.php:4990
 msgid "Title & Meta (SEO)"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4971
+#: ../includes/classes/class-settings-panel.php:5003
 msgid "Miscellaneous"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:4982
+#: ../includes/classes/class-settings-panel.php:5014
 msgid "Debugging"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:5047
+#: ../includes/classes/class-settings-panel.php:5079
 msgid "Web push admin events backup"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:5055
+#: ../includes/classes/class-settings-panel.php:5087
 msgid "Web push listing owner events backup"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:5411
+#: ../includes/classes/class-settings-panel.php:5443
 msgid "Checked"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:5415
+#: ../includes/classes/class-settings-panel.php:5447
 msgid "Unchecked"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:5428
+#: ../includes/classes/class-settings-panel.php:5460
 msgid "Uploaded"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:5437
+#: ../includes/classes/class-settings-panel.php:5469
 msgid "Provided"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:5446
+#: ../includes/classes/class-settings-panel.php:5478
 msgid "Pin added"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:5450
+#: ../includes/classes/class-settings-panel.php:5482
 msgid "Map hidden"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:5459
+#: ../includes/classes/class-settings-panel.php:5491
 msgid "Button text"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:5463
+#: ../includes/classes/class-settings-panel.php:5495
 msgid "Button URL"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:5467
+#: ../includes/classes/class-settings-panel.php:5499
 msgid "Complete button"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:5934
+#: ../includes/classes/class-settings-panel.php:5966
 msgid "Order Created"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:5938
+#: ../includes/classes/class-settings-panel.php:5970
 msgid "Order Completed"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:5942
+#: ../includes/classes/class-settings-panel.php:5974
 msgid "New Listing Submitted"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:5946
+#: ../includes/classes/class-settings-panel.php:5978
 msgid "Listing Approved/Published"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:5950
+#: ../includes/classes/class-settings-panel.php:5982
 msgid "Listing Edited"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:5954
+#: ../includes/classes/class-settings-panel.php:5986
 msgid "Listing Deleted"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:5958
+#: ../includes/classes/class-settings-panel.php:5990
 msgid "Listing Contact Form"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:5962
+#: ../includes/classes/class-settings-panel.php:5994
 msgid "Listing Review"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:5966
+#: ../includes/classes/class-settings-panel.php:5998
 msgid "Listing Renewed"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:6026
+#: ../includes/classes/class-settings-panel.php:6058
 msgid "Listing nearly Expired"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:6030
+#: ../includes/classes/class-settings-panel.php:6062
 msgid "Listing Expired"
 msgstr ""
 
-#: ../includes/classes/class-settings-panel.php:6038
+#: ../includes/classes/class-settings-panel.php:6070
 msgid "Listing Rejected"
 msgstr ""
 
@@ -10462,36 +10490,36 @@ msgid_plural "Reviews"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../includes/model/Listings.php:1477
+#: ../includes/model/Listings.php:1536
 msgid "No listing found."
 msgstr ""
 
-#: ../includes/model/Listings.php:2045
+#: ../includes/model/Listings.php:2104
 msgid "Posted %s ago"
 msgstr ""
 
-#: ../includes/model/Listings.php:2105
+#: ../includes/model/Listings.php:2164
 msgctxt "search result header"
 msgid "%s result"
 msgid_plural "%s results"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../includes/model/Listings.php:2103
+#: ../includes/model/Listings.php:2162
 msgctxt "search result header"
 msgid "%s result in %s"
 msgid_plural "%s results in %s"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../includes/model/Listings.php:2101
+#: ../includes/model/Listings.php:2160
 msgctxt "search result header"
 msgid "%s result for %s"
 msgid_plural "%s results for %s"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../includes/model/Listings.php:2099
+#: ../includes/model/Listings.php:2158
 msgctxt "search result header"
 msgid "%s result for %s in %s"
 msgid_plural "%s results for %s in %s"
@@ -10605,19 +10633,19 @@ msgstr ""
 msgid "Only bank-transfer transactions can be deleted."
 msgstr ""
 
-#: ../includes/order/class-migration-state.php:40, ../includes/order/class-migration-state.php:47, ../includes/order/class-mutation.php:164
+#: ../includes/order/class-migration-state.php:40, ../includes/order/class-migration-state.php:47, ../includes/order/class-mutation.php:331
 msgid "The order activity migration checkpoint could not be saved."
 msgstr ""
 
-#: ../includes/order/class-mutation.php:125
+#: ../includes/order/class-mutation.php:292
 msgid "The order database upgrade is required."
 msgstr ""
 
-#: ../includes/order/class-mutation.php:171
+#: ../includes/order/class-mutation.php:338
 msgid "The order update could not be saved."
 msgstr ""
 
-#: ../includes/order/class-mutation.php:200
+#: ../includes/order/class-mutation.php:367
 msgid "Order activities require the order database upgrade and InnoDB storage."
 msgstr ""
 
@@ -11010,27 +11038,31 @@ msgstr ""
 msgid "<strong>Error</strong>: You already shared a review."
 msgstr ""
 
-#: ../includes/review/class-email.php:101
-msgid "Anonymous"
-msgstr ""
-
-#: ../includes/review/class-email.php:103
-msgid "View review"
+#: ../includes/review/class-email.php:162
+msgid "[==SITE_NAME==] New review at ==LISTING_TITLE=="
 msgstr ""
 
 #. translators: 1: Site name, 2: Listing title.
-#: ../includes/review/class-email.php:107
+#: ../includes/review/class-email.php:166
 msgid "[%1$s] New review at \"%2$s\""
 msgstr ""
 
+#. translators: 1: Listing URL, 2: Reviewer name, 3: Reviewer email, 4: Review content.
+#: ../includes/review/class-email.php:179
+msgid "Dear Admin,<br /><br />A new review at %1$s.<br /><br />Name: %2$s<br />Email: %3$s<br />Review: %4$s"
+msgstr ""
+
 #. translators: 1: Listing title, 2: Public reviewer name, 3: Star rating, 4: Review text, 5: Public review link.
-#: ../includes/review/class-email.php:110
+#: ../includes/review/class-email.php:186
 msgid "Listing: %1$s<br />Reviewer: %2$s<br />Rating: %3$s / 5<br />Review: %4$s<br /><br />%5$s"
 msgstr ""
 
-#. translators: %1$s: Listing URL, %2$s: Comment author name, %3$s: Comment author email, %4$s: Review content
-#: ../includes/review/class-email.php:154
-msgid "Dear Admin,<br /><br />A new review at %1$s.<br /><br />Name: %2$s<br />Email: %3$s<br />Review: %4$s"
+#: ../includes/review/class-email.php:203
+msgid "Anonymous"
+msgstr ""
+
+#: ../includes/review/class-email.php:234
+msgid "View review"
 msgstr ""
 
 #: ../includes/review/class-markup.php:21

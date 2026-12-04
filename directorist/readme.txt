@@ -5,7 +5,7 @@ Tags: business directory, listings, classifieds, directory plugin, directory
 Requires at least: 4.6
 Tested up to: 7.1
 Requires PHP: 7.0
-Stable tag: 8.12.3
+Stable tag: 8.12.4
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -299,6 +299,19 @@ Directorist is developer-friendly with plenty of hooks and filters. You can exte
 Directorist comes with an AI-powered directory builder. Use the Create with AI option, provide directory name, location and AI will build the directory for you.
 
 == Changelog ==
+
+= 8.12.4 - Dec 3, 2026 =
+
+**Improved**
+
+- Added Razorpay Payment Gateway to the Themes & Extensions catalog.
+- Added editable subjects and messages for owner and admin review notification emails.
+
+**Fixed**
+
+- Category and location URLs losing listing filters when translated pages share the same slug in WPML.
+- Listing website URLs displaying incorrectly on RTL pages.
+- Order callbacks running after rolled-back changes or being skipped for successfully saved changes.
 
 = 8.12.3 - Dec 2, 2026 =
 

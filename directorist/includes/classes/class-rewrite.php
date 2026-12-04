@@ -12,6 +12,7 @@ if ( ! class_exists( 'ATBDP_Rewrite' ) ) :
         public function __construct() {
             // add the rewrite rules to the init hook
             add_action( 'init', [ $this, 'add_write_rules' ] );
+            add_action( 'parse_request', [ $this, 'resolve_wpml_taxonomy_page' ] );
 
             $flush_rewrite_rules_on_demand = apply_filters( 'directorist_flush_rewrite_rules_on_demand', false );
 
@@ -98,6 +99,50 @@ if ( ! class_exists( 'ATBDP_Rewrite' ) ) :
             }
 
             return apply_filters( 'directorist_rewrite_get_page_slug', $slug, $page_id, $default_slug );
+        }
+
+        /**
+         * Resolve shared category and location paths in the current WPML language.
+         *
+         * @param WP $wp Current WordPress request.
+         */
+        public function resolve_wpml_taxonomy_page( $wp ) {
+            if ( empty( $wp->matched_rule ) || empty( $wp->query_vars['page_id'] ) || ! has_filter( 'wpml_object_id' ) ) {
+                return;
+            }
+
+            $matched_query = wp_parse_args( $wp->matched_query );
+            $page_id       = (int) $wp->query_vars['page_id'];
+
+            if ( $page_id !== (int) ( $matched_query['page_id'] ?? 0 ) ) {
+                return;
+            }
+
+            $routes = [
+                'atbdp_category' => [ 'single_category_page', 'directory-single-category' ],
+                'atbdp_location' => [ 'single_location_page', 'directory-single-location' ],
+            ];
+
+            foreach ( $routes as $query_var => [ $page_option, $default_slug ] ) {
+                if ( ! isset( $matched_query[ $query_var ] ) || ! in_array( $page_id, $this->get_page_ids( $page_option ), true ) ) {
+                    continue;
+                }
+
+                $language = apply_filters( 'wpml_current_language', null );
+                if ( ! $language ) {
+                    return;
+                }
+
+                $translated_page_id = (int) apply_filters( 'wpml_object_id', $page_id, 'page', false, $language );
+
+                // Translations with distinct paths keep their own rewrite rules.
+                if ( $translated_page_id && $translated_page_id !== $page_id && 'publish' === get_post_status( $translated_page_id )
+                    && $this->get_page_slug( $translated_page_id, $default_slug ) === $this->get_page_slug( $page_id, $default_slug ) ) {
+                    $wp->query_vars['page_id'] = $translated_page_id;
+                }
+
+                return;
+            }
         }
 
         public function add_write_rules() {

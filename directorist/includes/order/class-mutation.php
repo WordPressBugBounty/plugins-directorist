@@ -5,6 +5,48 @@ namespace Directorist\Order;
 defined( 'ABSPATH' ) || exit;
 
 class Mutation {
+    private const TRANSACTION_SYNTAX = <<<'REGEX'
+    (?(DEFINE)
+        (?<savepoint_verb>
+            SAVEPOINT
+            | RELEASE (?&space) SAVEPOINT
+            | ROLLBACK (?&space) (?: WORK (?&space) )? TO (?: (?&space) SAVEPOINT )?
+        )
+        (?<name_byte> [a-z0-9_$\x80-\xff] )
+        (?<word_end> (?! (?&name_byte) ) )
+        (?<space> (?&trivia)++ )
+        (?<padding> (?&trivia)*+ )
+        (?<statement_end> (?&padding) ;? (?&padding) \z )
+        (?<trivia>
+            [\x09-\x0d\x20]++
+            | /\* (?! ! | M! ) (?: [^*]++ | \*(?!/) )*+ \*/
+            | \x23 [^\n]*+
+            | -- (?= [\x00-\x20\x7f] ) [^\n]*+
+        )
+    )
+REGEX;
+
+    private const SAVEPOINT_PREFIX = '~\A (?&padding) (?&savepoint_verb) (?&word_end)' . self::TRANSACTION_SYNTAX . '~ix';
+
+    // Match complete savepoint names and distinguish ROLLBACK TO from a full rollback.
+    private const TRANSACTION_BOUNDARY = <<<'REGEX'
+~
+    \A (?&padding)
+    (?:
+        (?<savepoint_command> (?&savepoint_verb) )
+        (?&word_end) (?&padding)
+        (?<name> `(?: [^`]++ | `` )*+ ` | "(?: [^"]++ | "" )*+ " | (?&name_byte)++ )
+        (?&statement_end)
+        | (?<transaction>
+            START (?&space) TRANSACTION
+            | BEGIN
+            | COMMIT
+            | ROLLBACK (?! (?&space) (?: WORK (?&space) )? TO (?&word_end) )
+        ) (?&word_end)
+    )
+REGEX
+    . self::TRANSACTION_SYNTAX . '~ix';
+
     private static $active = false;
 
     private static $depth = 0;
@@ -19,6 +61,8 @@ class Mutation {
 
     private static $committed = [];
 
+    private static $savepoints = [];
+
     public static function register_hooks() {
         // wpdb exposes a filter before execution, so check its result at the next
         // query or at shutdown for MCP and gateways that own their transactions.
@@ -27,36 +71,155 @@ class Mutation {
     }
 
     public static function observe_transaction( $sql ) {
-        self::confirm_boundary();
-        if ( preg_match( '/^\s*(START\s+TRANSACTION|BEGIN|COMMIT|ROLLBACK)\b/i', $sql, $match )
-            && ! preg_match( '/^\s*ROLLBACK\s+(?:WORK\s+)?TO\b/i', $sql ) ) {
-            self::$boundary = [ $sql, strtoupper( $match[1] ) ];
+        // Let wpdb handle canceled queries after settling the previous statement.
+        if ( ! self::confirm_boundary( true ) || ! $sql || ! is_string( $sql ) ) {
+            return $sql;
         }
+
+        $parsed_sql = self::sql_for_boundary_parsing( $sql );
+        if ( ! preg_match( self::TRANSACTION_BOUNDARY, $parsed_sql, $match, PREG_UNMATCHED_AS_NULL ) ) {
+            return $sql;
+        }
+
+        $depth = self::query_depth();
+        if ( null === $match['name'] ) {
+            self::$boundary = [ $sql, strtoupper( $match['transaction'] ), null, $depth ];
+            return $sql;
+        }
+
+        $name = $match['name'];
+        if ( '`' === $name[0] || '"' === $name[0] ) {
+            $quote = $name[0];
+            $name  = str_replace( $quote . $quote, $quote, substr( $name, 1, -1 ) );
+        }
+        self::$boundary = [ $sql, strtoupper( $match['savepoint_command'] ), self::resolve_savepoint_key( $name ), $depth ];
 
         return $sql;
     }
 
-    private static function confirm_boundary() {
+    private static function sql_for_boundary_parsing( string $sql ): string {
+        global $wpdb;
+
+        if ( ! preg_match( self::SAVEPOINT_PREFIX, $sql ) || ! preg_match( '/[\x80-\xff]/', $sql ) ) {
+            return $sql;
+        }
+
+        $charset = self::check_result( $wpdb->get_var( 'SELECT @@character_set_client' ) );
+        if ( ! is_string( $charset ) || ! preg_match( '/\A[a-z0-9_]+\z/', $charset ) ) {
+            self::check_result( false );
+        }
+        if ( in_array( $charset, [ 'utf8', 'utf8mb3', 'utf8mb4' ], true ) ) {
+            return $sql;
+        }
+
+        // Decode before reading quotes or identifiers. The observer keeps the
+        // original SQL bytes so it can match the statement wpdb actually ran.
+        $decode_query = $wpdb->prepare(
+            'SELECT HEX(CONVERT(CONVERT(UNHEX(%s) USING ' . $charset . ') USING utf8mb4))',
+            bin2hex( $sql )
+        );
+        return hex2bin( self::check_result( $wpdb->get_var( $decode_query ) ) );
+    }
+
+    private static function resolve_savepoint_key( string $name ): string {
+        global $wpdb;
+
+        $multibyte = '/[\x80-\xff]/';
+        $ascii     = ! preg_match( $multibyte, $name );
+        $key       = 'savepoint:' . ( $ascii ? strtr( $name, 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz' ) : $name );
+        if ( isset( self::$savepoints[ $key ] ) || ! self::$savepoints ) {
+            return $key;
+        }
+
+        $candidates = array_keys( self::$savepoints );
+        if ( $ascii ) {
+            $candidates = array_values( preg_grep( $multibyte, $candidates ) );
+            if ( ! $candidates ) {
+                return $key;
+            }
+        }
+
+        // MySQL compares savepoint names using its system collation. A suffix keeps
+        // trailing spaces significant in SQL comparisons using that collation.
+        $names       = array_map(
+            static function ( string $candidate ): string {
+                return bin2hex( $candidate . '.' );
+            },
+            array_merge( [ $key ], $candidates )
+        );
+        $comparisons = implode( ', ', array_fill( 0, count( $names ), 'CONVERT(UNHEX(%s) USING utf8) COLLATE utf8_general_ci' ) );
+        $position    = (int) self::check_result( $wpdb->get_var( $wpdb->prepare( 'SELECT FIELD(' . $comparisons . ')', $names ) ) );
+
+        return $candidates[ $position - 1 ] ?? $key;
+    }
+
+    private static function query_depth(): int {
+        global $wpdb;
+
+        $depth = 0;
+        foreach ( debug_backtrace( DEBUG_BACKTRACE_PROVIDE_OBJECT | DEBUG_BACKTRACE_IGNORE_ARGS ) as $frame ) {
+            if ( 'query' === $frame['function'] && $wpdb === ( $frame['object'] ?? null ) ) {
+                ++$depth;
+            }
+        }
+        return $depth;
+    }
+
+    private static function confirm_boundary( bool $before_query = false ): bool {
         global $wpdb;
         if ( ! self::$boundary ) {
-            return;
+            return true;
         }
 
-        [ $sql, $command ] = self::$boundary;
+        [ $sql, $command, $savepoint, $depth ] = self::$boundary;
+        // wpdb can issue a nested charset validation query before it runs the
+        // statement. At a new query's filter, exclude that query's own frame.
+        if ( $depth && self::query_depth() - (int) $before_query >= $depth ) {
+            return false;
+        }
+
         self::$boundary = null;
         if ( $sql !== $wpdb->last_query || '' !== $wpdb->last_error || true !== $wpdb->result ) {
-            return;
+            return true;
         }
 
+        if ( null !== $savepoint ) {
+            self::confirm_savepoint( $command, $savepoint );
+            return true;
+        }
+
+        self::$savepoints = [];
         self::$active = 'COMMIT' !== $command && 'ROLLBACK' !== $command;
         if ( self::$active ) {
-            return;
+            return true;
         }
 
         if ( 'COMMIT' === $command ) {
-            self::$committed += self::$pending;
+            // The same key may legitimately be queued in two separate transactions.
+            self::$committed = array_merge( self::$committed, array_values( self::$pending ) );
         }
         self::$pending = [];
+        return true;
+    }
+
+    private static function confirm_savepoint( string $command, string $savepoint ) {
+        if ( 'SAVEPOINT' === $command ) {
+            // Replacing a savepoint moves it to the end of the current transaction.
+            unset( self::$savepoints[ $savepoint ] );
+            self::$savepoints[ $savepoint ] = self::$pending;
+            return;
+        }
+
+        if ( 0 === strpos( $command, 'RELEASE' ) ) {
+            unset( self::$savepoints[ $savepoint ] );
+            return;
+        }
+
+        if ( isset( self::$savepoints[ $savepoint ] ) ) {
+            $index = array_search( $savepoint, array_keys( self::$savepoints ), true );
+            self::$pending = self::$savepoints[ $savepoint ];
+            self::$savepoints = array_slice( self::$savepoints, 0, $index + 1, true );
+        }
     }
 
     public static function in_transaction(): bool {
@@ -71,9 +234,11 @@ class Mutation {
                 global $wpdb;
 
                 // A savepoint rollback or lost connection can remove the activity.
-                $exists = self::check_result( $wpdb->get_var( $wpdb->prepare(
-                    "SELECT id FROM {$wpdb->prefix}directorist_order_activities WHERE id = %d", $activity_id
-                ) ) );
+                $exists = self::check_result(
+                    $wpdb->get_var(
+                        $wpdb->prepare( "SELECT id FROM {$wpdb->prefix}directorist_order_activities WHERE id = %d", $activity_id )
+                    )
+                );
                 if ( (int) $exists === $activity_id ) {
                     $callback();
                 }
@@ -81,7 +246,9 @@ class Mutation {
         );
     }
 
+    /** Queue one callback per key in the current transaction. */
     public static function defer_until_commit( string $key, callable $callback ) {
+        self::confirm_boundary();
         self::$pending[ $key ] = $callback;
     }
 
